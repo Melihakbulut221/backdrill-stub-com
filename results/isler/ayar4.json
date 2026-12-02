@@ -1,0 +1,3 @@
+{"d_nofence": {"board": "host30", "stub": 0.0, "mesh": 20.0, "fence": 0, "exc_list": [1], "nrts": 16000},
+ "d_nof_adj300": {"board": "host30", "stub": 0.0, "mesh": 20.0, "fence": 0, "ra_adj": 300.0, "exc_list": [1], "nrts": 16000},
+ "d_nof_adj300_g500": {"board": "host30", "stub": 0.0, "mesh": 20.0, "fence": 0, "ra_adj": 300.0, "rgv": 500.0, "exc_list": [1], "nrts": 16000}}

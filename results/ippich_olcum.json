@@ -1,0 +1,63 @@
+{
+ "SE04": {
+  "f_r_GHz": 39.12,
+  "stub_um": 307.5,
+  "stub_sides_um": [
+   305,
+   310
+  ],
+  "pixel_y": 97.0
+ },
+ "SE05": {
+  "f_r_GHz": 38.01,
+  "stub_um": 449.0,
+  "stub_sides_um": [
+   440,
+   458
+  ],
+  "pixel_y": 107.0
+ },
+ "SE06": {
+  "f_r_GHz": 34.21,
+  "stub_um": 704.0,
+  "stub_sides_um": [
+   693,
+   715
+  ],
+  "pixel_y": 141.5
+ },
+ "SE07": {
+  "f_r_GHz": 28.31,
+  "stub_um": 966.0,
+  "stub_sides_um": [
+   955,
+   977
+  ],
+  "pixel_y": 195.0
+ },
+ "SE08": {
+  "f_r_GHz": 23.12,
+  "stub_um": 1221.5,
+  "stub_sides_um": [
+   1217,
+   1226
+  ],
+  "pixel_y": 242.0
+ },
+ "SE09": {
+  "f_r_GHz": 16.01,
+  "stub_um": 1851.5,
+  "stub_sides_um": [
+   1854,
+   1849
+  ],
+  "pixel_y": 306.5
+ },
+ "SE10": {
+  "f_r_GHz": 10.88,
+  "stub_um": null,
+  "stub_sides_um": null,
+  "pixel_y": 353.0
+ },
+ "_note": "Digitised from Ippich, IPC APEX EXPO 2013, Fig. 17 (main effects plot, means over 4 antipads x 5 panels x 2 coupons); grid rows 40 GHz at y=89 px and 10 GHz at y=362 px (45.33 px per 5 GHz), +-0.5 px -> +-0.06 GHz; stub lengths = mean of the two cross-section readings of Fig. 28 (slide 48); SE10 = no backdrill. SE04/SE05 are at the 40 GHz VNA limit and are not used as validation points."
+}

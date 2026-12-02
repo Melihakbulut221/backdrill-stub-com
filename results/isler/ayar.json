@@ -1,0 +1,2 @@
+{"a_rv100_ra450": {"board": "host30", "stub": 0.0, "mesh": 20.0, "rv": 100.0, "rpad": 175.0, "ra": 450.0, "oval": 1, "exc_list": [1]},
+ "a_rv125_ra500": {"board": "host30", "stub": 0.0, "mesh": 20.0, "rv": 125.0, "ra": 500.0, "oval": 1, "exc_list": [1]}}

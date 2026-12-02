@@ -1,0 +1,58 @@
+{
+ "i_SE04": {
+  "board": "ippich",
+  "stub": 307.5,
+  "exc_list": [
+   1
+  ],
+  "nrts": 14000
+ },
+ "i_SE05": {
+  "board": "ippich",
+  "stub": 449.0,
+  "exc_list": [
+   1
+  ],
+  "nrts": 14000
+ },
+ "i_SE06": {
+  "board": "ippich",
+  "stub": 704.0,
+  "exc_list": [
+   1
+  ],
+  "nrts": 14000
+ },
+ "i_SE07": {
+  "board": "ippich",
+  "stub": 966.0,
+  "exc_list": [
+   1
+  ],
+  "nrts": 14000
+ },
+ "i_SE08": {
+  "board": "ippich",
+  "stub": 1221.5,
+  "exc_list": [
+   1
+  ],
+  "nrts": 14000
+ },
+ "i_SE09": {
+  "board": "ippich",
+  "stub": 1851.5,
+  "exc_list": [
+   1
+  ],
+  "nrts": 14000
+ },
+ "i_SE10": {
+  "board": "ippich",
+  "stub": "tam",
+  "exc_list": [
+   1
+  ],
+  "nrts": 14000
+ }
+}

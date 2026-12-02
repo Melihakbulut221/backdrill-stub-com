@@ -1,0 +1,38 @@
+{
+ "i_SE07_rv125": {
+  "board": "ippich",
+  "stub": 966.0,
+  "exc_list": [
+   1
+  ],
+  "rv": 125.0,
+  "nrts": 14000
+ },
+ "i_SE07_rv175": {
+  "board": "ippich",
+  "stub": 966.0,
+  "exc_list": [
+   1
+  ],
+  "rv": 175.0,
+  "nrts": 14000
+ },
+ "i_SE07_ra50": {
+  "board": "ippich",
+  "stub": 966.0,
+  "exc_list": [
+   1
+  ],
+  "ra": 635.0,
+  "nrts": 14000
+ },
+ "i_SE07_ra90": {
+  "board": "ippich",
+  "stub": 966.0,
+  "exc_list": [
+   1
+  ],
+  "ra": 1143.0,
+  "nrts": 14000
+ }
+}

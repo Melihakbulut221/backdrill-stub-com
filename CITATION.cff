@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint."
+title: "Residual Back-Drill Via Stubs and the 802.3dj Channel Operating Margin: An Open 3-D FDTD Study Benchmarked Against Measured Stub Resonances"
+authors:
+  - family-names: Akbulut
+    given-names: Hasan Melih
+    orcid: "https://orcid.org/0009-0002-5596-2031"
+type: article
+date-released: 2026-12-02
+url: "https://melihakbulut221.github.io/backdrill-stub-com/"
+repository-code: "https://github.com/Melihakbulut221/backdrill-stub-com"
+license: BSD-3-Clause
+keywords: [back-drilling, via stub, channel operating margin, IEEE 802.3dj, 224G, PAM4, FDTD, openEMS, effective return loss, signal integrity]
+preferred-citation:
+  type: article
+  title: "Residual Back-Drill Via Stubs and the 802.3dj Channel Operating Margin: An Open 3-D FDTD Study Benchmarked Against Measured Stub Resonances"
+  authors:
+    - family-names: Akbulut
+      given-names: Hasan Melih
+  year: 2026
+  month: 12
+  notes: "Preprint"
+  url: "https://melihakbulut221.github.io/backdrill-stub-com/"

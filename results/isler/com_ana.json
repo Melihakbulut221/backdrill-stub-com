@@ -1,0 +1,212 @@
+[
+ {
+  "key": "bare_L3_s0",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s0",
+  "rx": "h_s0"
+ },
+ {
+  "key": "bare_L3_s50",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s50",
+  "rx": "h_s50"
+ },
+ {
+  "key": "bare_L3_s100",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s100",
+  "rx": "h_s100"
+ },
+ {
+  "key": "bare_L3_s150",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s150",
+  "rx": "h_s150"
+ },
+ {
+  "key": "bare_L3_s200",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s200",
+  "rx": "h_s200"
+ },
+ {
+  "key": "bare_L3_s300",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s300",
+  "rx": "h_s300"
+ },
+ {
+  "key": "bare_L3_s400",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s400",
+  "rx": "h_s400"
+ },
+ {
+  "key": "bare_L3_s600",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s600",
+  "rx": "h_s600"
+ },
+ {
+  "key": "bare_L3_s800",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_s800",
+  "rx": "h_s800"
+ },
+ {
+  "key": "bare_L3_stam",
+  "ctx": "bare",
+  "L_in": 3,
+  "tx": "h_stam",
+  "rx": "h_stam"
+ },
+ {
+  "key": "bare_L8_s0",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s0",
+  "rx": "h_s0"
+ },
+ {
+  "key": "bare_L8_s50",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s50",
+  "rx": "h_s50"
+ },
+ {
+  "key": "bare_L8_s100",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s100",
+  "rx": "h_s100"
+ },
+ {
+  "key": "bare_L8_s150",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s150",
+  "rx": "h_s150"
+ },
+ {
+  "key": "bare_L8_s200",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s200",
+  "rx": "h_s200"
+ },
+ {
+  "key": "bare_L8_s300",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s300",
+  "rx": "h_s300"
+ },
+ {
+  "key": "bare_L8_s400",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s400",
+  "rx": "h_s400"
+ },
+ {
+  "key": "bare_L8_s600",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s600",
+  "rx": "h_s600"
+ },
+ {
+  "key": "bare_L8_s800",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s800",
+  "rx": "h_s800"
+ },
+ {
+  "key": "bare_L8_stam",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_stam",
+  "rx": "h_stam"
+ },
+ {
+  "key": "bare_L13_s0",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s0",
+  "rx": "h_s0"
+ },
+ {
+  "key": "bare_L13_s50",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s50",
+  "rx": "h_s50"
+ },
+ {
+  "key": "bare_L13_s100",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s100",
+  "rx": "h_s100"
+ },
+ {
+  "key": "bare_L13_s150",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s150",
+  "rx": "h_s150"
+ },
+ {
+  "key": "bare_L13_s200",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s200",
+  "rx": "h_s200"
+ },
+ {
+  "key": "bare_L13_s300",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s300",
+  "rx": "h_s300"
+ },
+ {
+  "key": "bare_L13_s400",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s400",
+  "rx": "h_s400"
+ },
+ {
+  "key": "bare_L13_s600",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s600",
+  "rx": "h_s600"
+ },
+ {
+  "key": "bare_L13_s800",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_s800",
+  "rx": "h_s800"
+ },
+ {
+  "key": "bare_L13_stam",
+  "ctx": "bare",
+  "L_in": 13,
+  "tx": "h_stam",
+  "rx": "h_stam"
+ }
+]

@@ -1,0 +1,35 @@
+{
+ "h_s0_m45": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 0.0,
+  "mesh": 45.0,
+  "exc_list": [
+   1
+  ],
+  "nrts": 12000
+ },
+ "h_s200_m45": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 200.0,
+  "mesh": 45.0,
+  "exc_list": [
+   1
+  ],
+  "nrts": 12000
+ },
+ "h_s200_m20": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 200.0,
+  "mesh": 20.0,
+  "exc_list": [
+   1
+  ],
+  "nrts": 16000
+ }
+}

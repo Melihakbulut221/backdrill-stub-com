@@ -1,0 +1,142 @@
+[
+ {
+  "key": "bare_L8_t0_r100",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s0",
+  "rx": "h_s100"
+ },
+ {
+  "key": "bare_L8_t0_r200",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s0",
+  "rx": "h_s200"
+ },
+ {
+  "key": "bare_L8_t0_r300",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s0",
+  "rx": "h_s300"
+ },
+ {
+  "key": "bare_L8_t0_r400",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s0",
+  "rx": "h_s400"
+ },
+ {
+  "key": "bare_L8_t100_r0",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s100",
+  "rx": "h_s0"
+ },
+ {
+  "key": "bare_L8_t100_r200",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s100",
+  "rx": "h_s200"
+ },
+ {
+  "key": "bare_L8_t100_r300",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s100",
+  "rx": "h_s300"
+ },
+ {
+  "key": "bare_L8_t100_r400",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s100",
+  "rx": "h_s400"
+ },
+ {
+  "key": "bare_L8_t200_r0",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s200",
+  "rx": "h_s0"
+ },
+ {
+  "key": "bare_L8_t200_r100",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s200",
+  "rx": "h_s100"
+ },
+ {
+  "key": "bare_L8_t200_r300",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s200",
+  "rx": "h_s300"
+ },
+ {
+  "key": "bare_L8_t200_r400",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s200",
+  "rx": "h_s400"
+ },
+ {
+  "key": "bare_L8_t300_r0",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s300",
+  "rx": "h_s0"
+ },
+ {
+  "key": "bare_L8_t300_r100",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s300",
+  "rx": "h_s100"
+ },
+ {
+  "key": "bare_L8_t300_r200",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s300",
+  "rx": "h_s200"
+ },
+ {
+  "key": "bare_L8_t300_r400",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s300",
+  "rx": "h_s400"
+ },
+ {
+  "key": "bare_L8_t400_r0",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s400",
+  "rx": "h_s0"
+ },
+ {
+  "key": "bare_L8_t400_r100",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s400",
+  "rx": "h_s100"
+ },
+ {
+  "key": "bare_L8_t400_r200",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s400",
+  "rx": "h_s200"
+ },
+ {
+  "key": "bare_L8_t400_r300",
+  "ctx": "bare",
+  "L_in": 8,
+  "tx": "h_s400",
+  "rx": "h_s300"
+ }
+]

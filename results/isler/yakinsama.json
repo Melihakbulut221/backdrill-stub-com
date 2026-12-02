@@ -1,0 +1,34 @@
+{
+ "h_s0_m30": {
+  "board": "host30",
+  "stub": 0.0,
+  "mesh": 30.0,
+  "exc_list": [
+   1
+  ]
+ },
+ "h_s200_m30": {
+  "board": "host30",
+  "stub": 200.0,
+  "mesh": 30.0,
+  "exc_list": [
+   1
+  ]
+ },
+ "h_s0_m13": {
+  "board": "host30",
+  "stub": 0.0,
+  "mesh": 13.333,
+  "exc_list": [
+   1
+  ]
+ },
+ "h_s200_m13": {
+  "board": "host30",
+  "stub": 200.0,
+  "mesh": 13.333,
+  "exc_list": [
+   1
+  ]
+ }
+}

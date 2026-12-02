@@ -1,0 +1,3 @@
+{"f_h6": {"board": "host30", "stub": 0.0, "mesh": 20.0, "fence": 0, "halka": "6", "exc_list": [1], "nrts": 16000},
+ "f_h6_adj300": {"board": "host30", "stub": 0.0, "mesh": 20.0, "fence": 0, "halka": "6", "ra_adj": 300.0, "exc_list": [1], "nrts": 16000},
+ "f_h6_g500": {"board": "host30", "stub": 0.0, "mesh": 20.0, "fence": 0, "halka": "6", "rgv": 500.0, "exc_list": [1], "nrts": 16000}}

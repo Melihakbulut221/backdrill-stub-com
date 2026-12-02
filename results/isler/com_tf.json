@@ -1,0 +1,72 @@
+[
+ {
+  "key": "tf_s0",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s0",
+  "rx": "h_s0"
+ },
+ {
+  "key": "tf_s50",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s50",
+  "rx": "h_s50"
+ },
+ {
+  "key": "tf_s100",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s100",
+  "rx": "h_s100"
+ },
+ {
+  "key": "tf_s150",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s150",
+  "rx": "h_s150"
+ },
+ {
+  "key": "tf_s200",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s200",
+  "rx": "h_s200"
+ },
+ {
+  "key": "tf_s300",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s300",
+  "rx": "h_s300"
+ },
+ {
+  "key": "tf_s400",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s400",
+  "rx": "h_s400"
+ },
+ {
+  "key": "tf_s600",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s600",
+  "rx": "h_s600"
+ },
+ {
+  "key": "tf_s800",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_s800",
+  "rx": "h_s800"
+ },
+ {
+  "key": "tf_stam",
+  "ctx": "tf",
+  "seg_in": 1.0,
+  "tx": "h_stam",
+  "rx": "h_stam"
+ }
+]

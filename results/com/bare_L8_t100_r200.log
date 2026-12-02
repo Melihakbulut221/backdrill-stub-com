@@ -1,0 +1,1811 @@
+Warning: COM_CONTRIBUTION_CURVES not functional yet with MLSE
+1 
+processing COM PDF KR_pkgA_ bare_L8_t100_r200--thru	Causality correction = -37.1 dB (not applied)
+KR_pkgA_ bare_L8_t100_r200--thru	Truncation ratio = -49.2 dB
+  optimize_fom: 1 gffe × 21 CTLE × 7 g_DC_HP × 1584 TXFFE × 49 itick = 11409552 evals
+    CTLE 1/21  g_dc=-20.00  best_FOM=-inf dB
+      TXFFE 1/1584  best=-inf dB
+      ** new best FOM = -11.123 dB (CTLE 1, TXFFE 5, itick=-24)
+      ** new best FOM = -9.937 dB (CTLE 1, TXFFE 5, itick=-23)
+      ** new best FOM = -9.034 dB (CTLE 1, TXFFE 5, itick=-22)
+      ** new best FOM = -8.370 dB (CTLE 1, TXFFE 5, itick=-21)
+      ** new best FOM = -7.615 dB (CTLE 1, TXFFE 5, itick=-20)
+      ** new best FOM = -6.951 dB (CTLE 1, TXFFE 5, itick=-19)
+      ** new best FOM = -6.092 dB (CTLE 1, TXFFE 5, itick=-18)
+      ** new best FOM = -1.654 dB (CTLE 1, TXFFE 5, itick=-17)
+      ** new best FOM = 2.077 dB (CTLE 1, TXFFE 5, itick=-16)
+      ** new best FOM = 3.522 dB (CTLE 1, TXFFE 5, itick=-15)
+      ** new best FOM = 4.114 dB (CTLE 1, TXFFE 5, itick=-14)
+      ** new best FOM = 5.468 dB (CTLE 1, TXFFE 5, itick=-13)
+      ** new best FOM = 6.501 dB (CTLE 1, TXFFE 5, itick=-12)
+      ** new best FOM = 6.950 dB (CTLE 1, TXFFE 5, itick=-11)
+      ** new best FOM = 7.267 dB (CTLE 1, TXFFE 5, itick=-10)
+      ** new best FOM = 7.515 dB (CTLE 1, TXFFE 5, itick=-9)
+      ** new best FOM = 7.718 dB (CTLE 1, TXFFE 5, itick=-8)
+      ** new best FOM = 7.870 dB (CTLE 1, TXFFE 5, itick=-7)
+      ** new best FOM = 7.967 dB (CTLE 1, TXFFE 5, itick=-6)
+      ** new best FOM = 8.020 dB (CTLE 1, TXFFE 5, itick=-5)
+      ** new best FOM = 8.057 dB (CTLE 1, TXFFE 5, itick=-4)
+      ** new best FOM = 8.087 dB (CTLE 1, TXFFE 5, itick=-3)
+      ** new best FOM = 8.112 dB (CTLE 1, TXFFE 5, itick=-2)
+      ** new best FOM = 8.148 dB (CTLE 1, TXFFE 5, itick=-1)
+      ** new best FOM = 8.183 dB (CTLE 1, TXFFE 5, itick=0)
+      ** new best FOM = 8.218 dB (CTLE 1, TXFFE 5, itick=1)
+      ** new best FOM = 8.251 dB (CTLE 1, TXFFE 5, itick=2)
+      ** new best FOM = 8.283 dB (CTLE 1, TXFFE 5, itick=3)
+      ** new best FOM = 8.304 dB (CTLE 1, TXFFE 5, itick=4)
+      ** new best FOM = 10.087 dB (CTLE 1, TXFFE 6, itick=2)
+      ** new best FOM = 10.098 dB (CTLE 1, TXFFE 6, itick=3)
+      ** new best FOM = 11.258 dB (CTLE 1, TXFFE 7, itick=1)
+      ** new best FOM = 11.982 dB (CTLE 1, TXFFE 8, itick=-1)
+      ** new best FOM = 12.017 dB (CTLE 1, TXFFE 8, itick=0)
+      ** new best FOM = 12.035 dB (CTLE 1, TXFFE 8, itick=1)
+      ** new best FOM = 12.530 dB (CTLE 1, TXFFE 9, itick=-1)
+      ** new best FOM = 12.562 dB (CTLE 1, TXFFE 9, itick=0)
+      ** new best FOM = 12.572 dB (CTLE 1, TXFFE 9, itick=1)
+      ** new best FOM = 12.934 dB (CTLE 1, TXFFE 10, itick=-1)
+      ** new best FOM = 12.963 dB (CTLE 1, TXFFE 10, itick=0)
+      ** new best FOM = 12.964 dB (CTLE 1, TXFFE 10, itick=1)
+      ** new best FOM = 13.245 dB (CTLE 1, TXFFE 11, itick=-1)
+      ** new best FOM = 13.268 dB (CTLE 1, TXFFE 11, itick=0)
+      ** new best FOM = 13.336 dB (CTLE 1, TXFFE 22, itick=-2)
+      ** new best FOM = 13.394 dB (CTLE 1, TXFFE 22, itick=-1)
+      ** new best FOM = 13.429 dB (CTLE 1, TXFFE 22, itick=0)
+      ** new best FOM = 13.438 dB (CTLE 1, TXFFE 22, itick=1)
+      ** new best FOM = 13.536 dB (CTLE 1, TXFFE 33, itick=-1)
+      ** new best FOM = 13.561 dB (CTLE 1, TXFFE 33, itick=0)
+      ** new best FOM = 13.565 dB (CTLE 1, TXFFE 33, itick=1)
+      ** new best FOM = 13.639 dB (CTLE 1, TXFFE 44, itick=-1)
+      ** new best FOM = 13.662 dB (CTLE 1, TXFFE 44, itick=0)
+      ** new best FOM = 13.664 dB (CTLE 1, TXFFE 44, itick=1)
+      ** new best FOM = 13.678 dB (CTLE 1, TXFFE 55, itick=-1)
+      ** new best FOM = 13.719 dB (CTLE 1, TXFFE 55, itick=0)
+      ** new best FOM = 13.742 dB (CTLE 1, TXFFE 55, itick=1)
+      ** new best FOM = 13.743 dB (CTLE 1, TXFFE 55, itick=2)
+      ** new best FOM = 13.747 dB (CTLE 1, TXFFE 55, itick=3)
+      ** new best FOM = 13.749 dB (CTLE 1, TXFFE 55, itick=4)
+      ** new best FOM = 13.806 dB (CTLE 1, TXFFE 66, itick=2)
+      ** new best FOM = 13.834 dB (CTLE 1, TXFFE 66, itick=3)
+      ** new best FOM = 13.838 dB (CTLE 1, TXFFE 66, itick=4)
+      ** new best FOM = 13.855 dB (CTLE 1, TXFFE 77, itick=2)
+      ** new best FOM = 13.910 dB (CTLE 1, TXFFE 77, itick=3)
+      ** new best FOM = 13.914 dB (CTLE 1, TXFFE 77, itick=4)
+      ** new best FOM = 13.941 dB (CTLE 1, TXFFE 88, itick=3)
+      ** new best FOM = 13.975 dB (CTLE 1, TXFFE 88, itick=4)
+      ** new best FOM = 13.981 dB (CTLE 1, TXFFE 88, itick=5)
+      ** new best FOM = 13.996 dB (CTLE 1, TXFFE 99, itick=3)
+      ** new best FOM = 14.032 dB (CTLE 1, TXFFE 99, itick=4)
+      ** new best FOM = 14.039 dB (CTLE 1, TXFFE 99, itick=5)
+      ** new best FOM = 14.045 dB (CTLE 1, TXFFE 110, itick=3)
+      ** new best FOM = 14.082 dB (CTLE 1, TXFFE 110, itick=4)
+      ** new best FOM = 14.090 dB (CTLE 1, TXFFE 110, itick=5)
+      ** new best FOM = 14.126 dB (CTLE 1, TXFFE 121, itick=5)
+      ** new best FOM = 14.134 dB (CTLE 1, TXFFE 121, itick=6)
+      ** new best FOM = 14.163 dB (CTLE 1, TXFFE 132, itick=5)
+      ** new best FOM = 14.171 dB (CTLE 1, TXFFE 132, itick=6)
+      ** new best FOM = 14.196 dB (CTLE 1, TXFFE 143, itick=6)
+      ** new best FOM = 14.203 dB (CTLE 1, TXFFE 143, itick=7)
+      ** new best FOM = 14.221 dB (CTLE 1, TXFFE 154, itick=6)
+      ** new best FOM = 14.227 dB (CTLE 1, TXFFE 154, itick=7)
+      TXFFE 159/1584  best=14.23 dB
+      ** new best FOM = 14.240 dB (CTLE 1, TXFFE 165, itick=6)
+      ** new best FOM = 14.245 dB (CTLE 1, TXFFE 165, itick=7)
+      ** new best FOM = 14.254 dB (CTLE 1, TXFFE 176, itick=7)
+      ** new best FOM = 14.258 dB (CTLE 1, TXFFE 176, itick=8)
+      ** new best FOM = 14.264 dB (CTLE 1, TXFFE 187, itick=7)
+      ** new best FOM = 14.266 dB (CTLE 1, TXFFE 187, itick=8)
+      ** new best FOM = 14.270 dB (CTLE 1, TXFFE 198, itick=7)
+      ** new best FOM = 14.271 dB (CTLE 1, TXFFE 198, itick=8)
+      TXFFE 317/1584  best=14.27 dB
+      TXFFE 475/1584  best=14.27 dB
+      TXFFE 633/1584  best=14.27 dB
+      TXFFE 791/1584  best=14.27 dB
+      TXFFE 949/1584  best=14.27 dB
+      TXFFE 1107/1584  best=14.27 dB
+      TXFFE 1265/1584  best=14.27 dB
+      TXFFE 1423/1584  best=14.27 dB
+      TXFFE 1581/1584  best=14.27 dB
+      TXFFE 1/1584  best=14.27 dB
+      TXFFE 159/1584  best=14.27 dB
+      ** new best FOM = 14.888 dB (CTLE 1, TXFFE 186, itick=6)
+      ** new best FOM = 14.930 dB (CTLE 1, TXFFE 186, itick=7)
+      ** new best FOM = 14.933 dB (CTLE 1, TXFFE 186, itick=8)
+      ** new best FOM = 14.955 dB (CTLE 1, TXFFE 187, itick=7)
+      ** new best FOM = 14.956 dB (CTLE 1, TXFFE 187, itick=8)
+      ** new best FOM = 14.961 dB (CTLE 1, TXFFE 198, itick=7)
+      TXFFE 317/1584  best=14.96 dB
+      TXFFE 475/1584  best=14.96 dB
+      TXFFE 633/1584  best=14.96 dB
+      TXFFE 791/1584  best=14.96 dB
+      TXFFE 949/1584  best=14.96 dB
+      TXFFE 1107/1584  best=14.96 dB
+      TXFFE 1265/1584  best=14.96 dB
+      TXFFE 1423/1584  best=14.96 dB
+      TXFFE 1581/1584  best=14.96 dB
+      TXFFE 1/1584  best=14.96 dB
+      TXFFE 159/1584  best=14.96 dB
+      ** new best FOM = 15.530 dB (CTLE 1, TXFFE 186, itick=5)
+      ** new best FOM = 15.551 dB (CTLE 1, TXFFE 186, itick=6)
+      ** new best FOM = 15.599 dB (CTLE 1, TXFFE 186, itick=7)
+      ** new best FOM = 15.600 dB (CTLE 1, TXFFE 186, itick=8)
+      ** new best FOM = 15.625 dB (CTLE 1, TXFFE 187, itick=7)
+      ** new best FOM = 15.625 dB (CTLE 1, TXFFE 187, itick=8)
+      ** new best FOM = 15.630 dB (CTLE 1, TXFFE 198, itick=7)
+      TXFFE 317/1584  best=15.63 dB
+      TXFFE 475/1584  best=15.63 dB
+      TXFFE 633/1584  best=15.63 dB
+      TXFFE 791/1584  best=15.63 dB
+      TXFFE 949/1584  best=15.63 dB
+      TXFFE 1107/1584  best=15.63 dB
+      TXFFE 1265/1584  best=15.63 dB
+      TXFFE 1423/1584  best=15.63 dB
+      TXFFE 1581/1584  best=15.63 dB
+      TXFFE 1/1584  best=15.63 dB
+      TXFFE 159/1584  best=15.63 dB
+      ** new best FOM = 16.120 dB (CTLE 1, TXFFE 186, itick=5)
+      ** new best FOM = 16.196 dB (CTLE 1, TXFFE 186, itick=6)
+      ** new best FOM = 16.239 dB (CTLE 1, TXFFE 186, itick=7)
+      ** new best FOM = 16.240 dB (CTLE 1, TXFFE 187, itick=6)
+      ** new best FOM = 16.282 dB (CTLE 1, TXFFE 187, itick=7)
+      ** new best FOM = 16.300 dB (CTLE 1, TXFFE 198, itick=7)
+      TXFFE 317/1584  best=16.30 dB
+      TXFFE 475/1584  best=16.30 dB
+      TXFFE 633/1584  best=16.30 dB
+      TXFFE 791/1584  best=16.30 dB
+      TXFFE 949/1584  best=16.30 dB
+      TXFFE 1107/1584  best=16.30 dB
+      TXFFE 1265/1584  best=16.30 dB
+      TXFFE 1423/1584  best=16.30 dB
+      TXFFE 1581/1584  best=16.30 dB
+      TXFFE 1/1584  best=16.30 dB
+      TXFFE 159/1584  best=16.30 dB
+      ** new best FOM = 16.699 dB (CTLE 1, TXFFE 186, itick=5)
+      ** new best FOM = 16.769 dB (CTLE 1, TXFFE 186, itick=6)
+      ** new best FOM = 16.805 dB (CTLE 1, TXFFE 186, itick=7)
+      ** new best FOM = 16.830 dB (CTLE 1, TXFFE 187, itick=6)
+      ** new best FOM = 16.865 dB (CTLE 1, TXFFE 187, itick=7)
+      ** new best FOM = 16.894 dB (CTLE 1, TXFFE 198, itick=7)
+      TXFFE 317/1584  best=16.89 dB
+      TXFFE 475/1584  best=16.89 dB
+      TXFFE 633/1584  best=16.89 dB
+      TXFFE 791/1584  best=16.89 dB
+      TXFFE 949/1584  best=16.89 dB
+      TXFFE 1107/1584  best=16.89 dB
+      TXFFE 1265/1584  best=16.89 dB
+      TXFFE 1423/1584  best=16.89 dB
+      TXFFE 1581/1584  best=16.89 dB
+      TXFFE 1/1584  best=16.89 dB
+      TXFFE 159/1584  best=16.89 dB
+      ** new best FOM = 16.978 dB (CTLE 1, TXFFE 186, itick=5)
+      ** new best FOM = 17.039 dB (CTLE 1, TXFFE 186, itick=6)
+      ** new best FOM = 17.063 dB (CTLE 1, TXFFE 186, itick=7)
+      ** new best FOM = 17.106 dB (CTLE 1, TXFFE 187, itick=6)
+      ** new best FOM = 17.128 dB (CTLE 1, TXFFE 187, itick=7)
+      ** new best FOM = 17.141 dB (CTLE 1, TXFFE 198, itick=6)
+      ** new best FOM = 17.158 dB (CTLE 1, TXFFE 198, itick=7)
+      TXFFE 317/1584  best=17.16 dB
+      TXFFE 475/1584  best=17.16 dB
+      TXFFE 633/1584  best=17.16 dB
+      TXFFE 791/1584  best=17.16 dB
+      TXFFE 949/1584  best=17.16 dB
+      TXFFE 1107/1584  best=17.16 dB
+      TXFFE 1265/1584  best=17.16 dB
+      TXFFE 1423/1584  best=17.16 dB
+      TXFFE 1581/1584  best=17.16 dB
+      TXFFE 1/1584  best=17.16 dB
+      TXFFE 159/1584  best=17.16 dB
+      ** new best FOM = 17.167 dB (CTLE 1, TXFFE 186, itick=5)
+      ** new best FOM = 17.243 dB (CTLE 1, TXFFE 186, itick=6)
+      ** new best FOM = 17.261 dB (CTLE 1, TXFFE 186, itick=7)
+      ** new best FOM = 17.313 dB (CTLE 1, TXFFE 187, itick=5)
+      ** new best FOM = 17.329 dB (CTLE 1, TXFFE 187, itick=6)
+      ** new best FOM = 17.333 dB (CTLE 1, TXFFE 198, itick=6)
+      ** new best FOM = 17.344 dB (CTLE 1, TXFFE 198, itick=7)
+      TXFFE 317/1584  best=17.34 dB
+      TXFFE 475/1584  best=17.34 dB
+      TXFFE 633/1584  best=17.34 dB
+      TXFFE 791/1584  best=17.34 dB
+      TXFFE 949/1584  best=17.34 dB
+      TXFFE 1107/1584  best=17.34 dB
+      TXFFE 1265/1584  best=17.34 dB
+      TXFFE 1423/1584  best=17.34 dB
+      TXFFE 1581/1584  best=17.34 dB
+    CTLE 2/21  g_dc=-19.00  best_FOM=17.34 dB
+      TXFFE 1/1584  best=17.34 dB
+      TXFFE 159/1584  best=17.34 dB
+      TXFFE 317/1584  best=17.34 dB
+      TXFFE 475/1584  best=17.34 dB
+      TXFFE 633/1584  best=17.34 dB
+      TXFFE 791/1584  best=17.34 dB
+      TXFFE 949/1584  best=17.34 dB
+      TXFFE 1107/1584  best=17.34 dB
+      TXFFE 1265/1584  best=17.34 dB
+      TXFFE 1423/1584  best=17.34 dB
+      TXFFE 1581/1584  best=17.34 dB
+      TXFFE 1/1584  best=17.34 dB
+      TXFFE 159/1584  best=17.34 dB
+      TXFFE 317/1584  best=17.34 dB
+      TXFFE 475/1584  best=17.34 dB
+      TXFFE 633/1584  best=17.34 dB
+      TXFFE 791/1584  best=17.34 dB
+      TXFFE 949/1584  best=17.34 dB
+      TXFFE 1107/1584  best=17.34 dB
+      TXFFE 1265/1584  best=17.34 dB
+      TXFFE 1423/1584  best=17.34 dB
+      TXFFE 1581/1584  best=17.34 dB
+      TXFFE 1/1584  best=17.34 dB
+      TXFFE 159/1584  best=17.34 dB
+      TXFFE 317/1584  best=17.34 dB
+      TXFFE 475/1584  best=17.34 dB
+      TXFFE 633/1584  best=17.34 dB
+      TXFFE 791/1584  best=17.34 dB
+      TXFFE 949/1584  best=17.34 dB
+      TXFFE 1107/1584  best=17.34 dB
+      TXFFE 1265/1584  best=17.34 dB
+      TXFFE 1423/1584  best=17.34 dB
+      TXFFE 1581/1584  best=17.34 dB
+      TXFFE 1/1584  best=17.34 dB
+      TXFFE 159/1584  best=17.34 dB
+      TXFFE 317/1584  best=17.34 dB
+      TXFFE 475/1584  best=17.34 dB
+      TXFFE 633/1584  best=17.34 dB
+      TXFFE 791/1584  best=17.34 dB
+      TXFFE 949/1584  best=17.34 dB
+      TXFFE 1107/1584  best=17.34 dB
+      TXFFE 1265/1584  best=17.34 dB
+      TXFFE 1423/1584  best=17.34 dB
+      TXFFE 1581/1584  best=17.34 dB
+      TXFFE 1/1584  best=17.34 dB
+      TXFFE 159/1584  best=17.34 dB
+      TXFFE 317/1584  best=17.34 dB
+      TXFFE 475/1584  best=17.34 dB
+      TXFFE 633/1584  best=17.34 dB
+      TXFFE 791/1584  best=17.34 dB
+      TXFFE 949/1584  best=17.34 dB
+      TXFFE 1107/1584  best=17.34 dB
+      TXFFE 1265/1584  best=17.34 dB
+      TXFFE 1423/1584  best=17.34 dB
+      TXFFE 1581/1584  best=17.34 dB
+      TXFFE 1/1584  best=17.34 dB
+      TXFFE 159/1584  best=17.34 dB
+      ** new best FOM = 17.408 dB (CTLE 2, TXFFE 186, itick=5)
+      ** new best FOM = 17.443 dB (CTLE 2, TXFFE 187, itick=4)
+      ** new best FOM = 17.487 dB (CTLE 2, TXFFE 187, itick=5)
+      ** new best FOM = 17.521 dB (CTLE 2, TXFFE 198, itick=6)
+      TXFFE 317/1584  best=17.52 dB
+      TXFFE 475/1584  best=17.52 dB
+      TXFFE 633/1584  best=17.52 dB
+      TXFFE 791/1584  best=17.52 dB
+      TXFFE 949/1584  best=17.52 dB
+      TXFFE 1107/1584  best=17.52 dB
+      TXFFE 1265/1584  best=17.52 dB
+      TXFFE 1423/1584  best=17.52 dB
+      TXFFE 1581/1584  best=17.52 dB
+      TXFFE 1/1584  best=17.52 dB
+      TXFFE 159/1584  best=17.52 dB
+      TXFFE 317/1584  best=17.52 dB
+      TXFFE 475/1584  best=17.52 dB
+      TXFFE 633/1584  best=17.52 dB
+      TXFFE 791/1584  best=17.52 dB
+      TXFFE 949/1584  best=17.52 dB
+      TXFFE 1107/1584  best=17.52 dB
+      TXFFE 1265/1584  best=17.52 dB
+      TXFFE 1423/1584  best=17.52 dB
+      TXFFE 1581/1584  best=17.52 dB
+    CTLE 3/21  g_dc=-18.00  best_FOM=17.52 dB
+      TXFFE 1/1584  best=17.52 dB
+      TXFFE 159/1584  best=17.52 dB
+      TXFFE 317/1584  best=17.52 dB
+      TXFFE 475/1584  best=17.52 dB
+      TXFFE 633/1584  best=17.52 dB
+      TXFFE 791/1584  best=17.52 dB
+      TXFFE 949/1584  best=17.52 dB
+      TXFFE 1107/1584  best=17.52 dB
+      TXFFE 1265/1584  best=17.52 dB
+      TXFFE 1423/1584  best=17.52 dB
+      TXFFE 1581/1584  best=17.52 dB
+      TXFFE 1/1584  best=17.52 dB
+      TXFFE 159/1584  best=17.52 dB
+      TXFFE 317/1584  best=17.52 dB
+      TXFFE 475/1584  best=17.52 dB
+      TXFFE 633/1584  best=17.52 dB
+      TXFFE 791/1584  best=17.52 dB
+      TXFFE 949/1584  best=17.52 dB
+      TXFFE 1107/1584  best=17.52 dB
+      TXFFE 1265/1584  best=17.52 dB
+      TXFFE 1423/1584  best=17.52 dB
+      TXFFE 1581/1584  best=17.52 dB
+      TXFFE 1/1584  best=17.52 dB
+      TXFFE 159/1584  best=17.52 dB
+      TXFFE 317/1584  best=17.52 dB
+      TXFFE 475/1584  best=17.52 dB
+      TXFFE 633/1584  best=17.52 dB
+      TXFFE 791/1584  best=17.52 dB
+      TXFFE 949/1584  best=17.52 dB
+      TXFFE 1107/1584  best=17.52 dB
+      TXFFE 1265/1584  best=17.52 dB
+      TXFFE 1423/1584  best=17.52 dB
+      TXFFE 1581/1584  best=17.52 dB
+      TXFFE 1/1584  best=17.52 dB
+      TXFFE 159/1584  best=17.52 dB
+      TXFFE 317/1584  best=17.52 dB
+      TXFFE 475/1584  best=17.52 dB
+      TXFFE 633/1584  best=17.52 dB
+      TXFFE 791/1584  best=17.52 dB
+      TXFFE 949/1584  best=17.52 dB
+      TXFFE 1107/1584  best=17.52 dB
+      TXFFE 1265/1584  best=17.52 dB
+      TXFFE 1423/1584  best=17.52 dB
+      TXFFE 1581/1584  best=17.52 dB
+      TXFFE 1/1584  best=17.52 dB
+      TXFFE 159/1584  best=17.52 dB
+      ** new best FOM = 17.546 dB (CTLE 3, TXFFE 198, itick=5)
+      ** new best FOM = 17.551 dB (CTLE 3, TXFFE 198, itick=6)
+      TXFFE 317/1584  best=17.55 dB
+      TXFFE 475/1584  best=17.55 dB
+      TXFFE 633/1584  best=17.55 dB
+      TXFFE 791/1584  best=17.55 dB
+      TXFFE 949/1584  best=17.55 dB
+      TXFFE 1107/1584  best=17.55 dB
+      TXFFE 1265/1584  best=17.55 dB
+      TXFFE 1423/1584  best=17.55 dB
+      TXFFE 1581/1584  best=17.55 dB
+      TXFFE 1/1584  best=17.55 dB
+      TXFFE 159/1584  best=17.55 dB
+      ** new best FOM = 17.585 dB (CTLE 3, TXFFE 186, itick=5)
+      ** new best FOM = 17.600 dB (CTLE 3, TXFFE 186, itick=6)
+      ** new best FOM = 17.609 dB (CTLE 3, TXFFE 186, itick=7)
+      ** new best FOM = 17.665 dB (CTLE 3, TXFFE 187, itick=5)
+      ** new best FOM = 17.679 dB (CTLE 3, TXFFE 187, itick=6)
+      ** new best FOM = 17.688 dB (CTLE 3, TXFFE 187, itick=7)
+      ** new best FOM = 17.706 dB (CTLE 3, TXFFE 198, itick=5)
+      ** new best FOM = 17.713 dB (CTLE 3, TXFFE 198, itick=6)
+      ** new best FOM = 17.721 dB (CTLE 3, TXFFE 198, itick=7)
+      TXFFE 317/1584  best=17.72 dB
+      TXFFE 475/1584  best=17.72 dB
+      TXFFE 633/1584  best=17.72 dB
+      TXFFE 791/1584  best=17.72 dB
+      TXFFE 949/1584  best=17.72 dB
+      TXFFE 1107/1584  best=17.72 dB
+      TXFFE 1265/1584  best=17.72 dB
+      TXFFE 1423/1584  best=17.72 dB
+      TXFFE 1581/1584  best=17.72 dB
+      TXFFE 1/1584  best=17.72 dB
+      TXFFE 159/1584  best=17.72 dB
+      TXFFE 317/1584  best=17.72 dB
+      TXFFE 475/1584  best=17.72 dB
+      TXFFE 633/1584  best=17.72 dB
+      TXFFE 791/1584  best=17.72 dB
+      TXFFE 949/1584  best=17.72 dB
+      TXFFE 1107/1584  best=17.72 dB
+      TXFFE 1265/1584  best=17.72 dB
+      TXFFE 1423/1584  best=17.72 dB
+      TXFFE 1581/1584  best=17.72 dB
+    CTLE 4/21  g_dc=-17.00  best_FOM=17.72 dB
+      TXFFE 1/1584  best=17.72 dB
+      TXFFE 159/1584  best=17.72 dB
+      TXFFE 317/1584  best=17.72 dB
+      TXFFE 475/1584  best=17.72 dB
+      TXFFE 633/1584  best=17.72 dB
+      TXFFE 791/1584  best=17.72 dB
+      TXFFE 949/1584  best=17.72 dB
+      TXFFE 1107/1584  best=17.72 dB
+      TXFFE 1265/1584  best=17.72 dB
+      TXFFE 1423/1584  best=17.72 dB
+      TXFFE 1581/1584  best=17.72 dB
+      TXFFE 1/1584  best=17.72 dB
+      TXFFE 159/1584  best=17.72 dB
+      TXFFE 317/1584  best=17.72 dB
+      TXFFE 475/1584  best=17.72 dB
+      TXFFE 633/1584  best=17.72 dB
+      TXFFE 791/1584  best=17.72 dB
+      TXFFE 949/1584  best=17.72 dB
+      TXFFE 1107/1584  best=17.72 dB
+      TXFFE 1265/1584  best=17.72 dB
+      TXFFE 1423/1584  best=17.72 dB
+      TXFFE 1581/1584  best=17.72 dB
+      TXFFE 1/1584  best=17.72 dB
+      TXFFE 159/1584  best=17.72 dB
+      TXFFE 317/1584  best=17.72 dB
+      TXFFE 475/1584  best=17.72 dB
+      TXFFE 633/1584  best=17.72 dB
+      TXFFE 791/1584  best=17.72 dB
+      TXFFE 949/1584  best=17.72 dB
+      TXFFE 1107/1584  best=17.72 dB
+      TXFFE 1265/1584  best=17.72 dB
+      TXFFE 1423/1584  best=17.72 dB
+      TXFFE 1581/1584  best=17.72 dB
+      TXFFE 1/1584  best=17.72 dB
+      TXFFE 159/1584  best=17.72 dB
+      TXFFE 317/1584  best=17.72 dB
+      TXFFE 475/1584  best=17.72 dB
+      TXFFE 633/1584  best=17.72 dB
+      TXFFE 791/1584  best=17.72 dB
+      TXFFE 949/1584  best=17.72 dB
+      TXFFE 1107/1584  best=17.72 dB
+      TXFFE 1265/1584  best=17.72 dB
+      TXFFE 1423/1584  best=17.72 dB
+      TXFFE 1581/1584  best=17.72 dB
+      TXFFE 1/1584  best=17.72 dB
+      TXFFE 159/1584  best=17.72 dB
+      ** new best FOM = 17.769 dB (CTLE 4, TXFFE 187, itick=5)
+      ** new best FOM = 17.793 dB (CTLE 4, TXFFE 187, itick=6)
+      ** new best FOM = 17.793 dB (CTLE 4, TXFFE 187, itick=7)
+      ** new best FOM = 17.818 dB (CTLE 4, TXFFE 198, itick=5)
+      ** new best FOM = 17.839 dB (CTLE 4, TXFFE 198, itick=6)
+      TXFFE 317/1584  best=17.84 dB
+      TXFFE 475/1584  best=17.84 dB
+      TXFFE 633/1584  best=17.84 dB
+      TXFFE 791/1584  best=17.84 dB
+      TXFFE 949/1584  best=17.84 dB
+      TXFFE 1107/1584  best=17.84 dB
+      TXFFE 1265/1584  best=17.84 dB
+      TXFFE 1423/1584  best=17.84 dB
+      TXFFE 1581/1584  best=17.84 dB
+      TXFFE 1/1584  best=17.84 dB
+      TXFFE 159/1584  best=17.84 dB
+      TXFFE 317/1584  best=17.84 dB
+      TXFFE 475/1584  best=17.84 dB
+      TXFFE 633/1584  best=17.84 dB
+      TXFFE 791/1584  best=17.84 dB
+      TXFFE 949/1584  best=17.84 dB
+      TXFFE 1107/1584  best=17.84 dB
+      TXFFE 1265/1584  best=17.84 dB
+      TXFFE 1423/1584  best=17.84 dB
+      TXFFE 1581/1584  best=17.84 dB
+      TXFFE 1/1584  best=17.84 dB
+      TXFFE 159/1584  best=17.84 dB
+      TXFFE 317/1584  best=17.84 dB
+      TXFFE 475/1584  best=17.84 dB
+      TXFFE 633/1584  best=17.84 dB
+      TXFFE 791/1584  best=17.84 dB
+      TXFFE 949/1584  best=17.84 dB
+      TXFFE 1107/1584  best=17.84 dB
+      TXFFE 1265/1584  best=17.84 dB
+      TXFFE 1423/1584  best=17.84 dB
+      TXFFE 1581/1584  best=17.84 dB
+    CTLE 5/21  g_dc=-16.00  best_FOM=17.84 dB
+      TXFFE 1/1584  best=17.84 dB
+      TXFFE 159/1584  best=17.84 dB
+      TXFFE 317/1584  best=17.84 dB
+      TXFFE 475/1584  best=17.84 dB
+      TXFFE 633/1584  best=17.84 dB
+      TXFFE 791/1584  best=17.84 dB
+      TXFFE 949/1584  best=17.84 dB
+      TXFFE 1107/1584  best=17.84 dB
+      TXFFE 1265/1584  best=17.84 dB
+      TXFFE 1423/1584  best=17.84 dB
+      TXFFE 1581/1584  best=17.84 dB
+      TXFFE 1/1584  best=17.84 dB
+      TXFFE 159/1584  best=17.84 dB
+      TXFFE 317/1584  best=17.84 dB
+      TXFFE 475/1584  best=17.84 dB
+      TXFFE 633/1584  best=17.84 dB
+      TXFFE 791/1584  best=17.84 dB
+      TXFFE 949/1584  best=17.84 dB
+      TXFFE 1107/1584  best=17.84 dB
+      TXFFE 1265/1584  best=17.84 dB
+      TXFFE 1423/1584  best=17.84 dB
+      TXFFE 1581/1584  best=17.84 dB
+      TXFFE 1/1584  best=17.84 dB
+      TXFFE 159/1584  best=17.84 dB
+      TXFFE 317/1584  best=17.84 dB
+      TXFFE 475/1584  best=17.84 dB
+      TXFFE 633/1584  best=17.84 dB
+      TXFFE 791/1584  best=17.84 dB
+      TXFFE 949/1584  best=17.84 dB
+      TXFFE 1107/1584  best=17.84 dB
+      TXFFE 1265/1584  best=17.84 dB
+      TXFFE 1423/1584  best=17.84 dB
+      TXFFE 1581/1584  best=17.84 dB
+      TXFFE 1/1584  best=17.84 dB
+      TXFFE 159/1584  best=17.84 dB
+      TXFFE 317/1584  best=17.84 dB
+      TXFFE 475/1584  best=17.84 dB
+      TXFFE 633/1584  best=17.84 dB
+      TXFFE 791/1584  best=17.84 dB
+      TXFFE 949/1584  best=17.84 dB
+      TXFFE 1107/1584  best=17.84 dB
+      TXFFE 1265/1584  best=17.84 dB
+      TXFFE 1423/1584  best=17.84 dB
+      TXFFE 1581/1584  best=17.84 dB
+      TXFFE 1/1584  best=17.84 dB
+      TXFFE 159/1584  best=17.84 dB
+      ** new best FOM = 17.851 dB (CTLE 5, TXFFE 176, itick=5)
+      ** new best FOM = 17.873 dB (CTLE 5, TXFFE 176, itick=6)
+      ** new best FOM = 17.908 dB (CTLE 5, TXFFE 187, itick=5)
+      ** new best FOM = 17.927 dB (CTLE 5, TXFFE 187, itick=6)
+      ** new best FOM = 17.974 dB (CTLE 5, TXFFE 198, itick=6)
+      TXFFE 317/1584  best=17.97 dB
+      TXFFE 475/1584  best=17.97 dB
+      TXFFE 633/1584  best=17.97 dB
+      TXFFE 791/1584  best=17.97 dB
+      TXFFE 949/1584  best=17.97 dB
+      TXFFE 1107/1584  best=17.97 dB
+      TXFFE 1265/1584  best=17.97 dB
+      TXFFE 1423/1584  best=17.97 dB
+      TXFFE 1581/1584  best=17.97 dB
+      TXFFE 1/1584  best=17.97 dB
+      TXFFE 159/1584  best=17.97 dB
+      TXFFE 317/1584  best=17.97 dB
+      TXFFE 475/1584  best=17.97 dB
+      TXFFE 633/1584  best=17.97 dB
+      TXFFE 791/1584  best=17.97 dB
+      TXFFE 949/1584  best=17.97 dB
+      TXFFE 1107/1584  best=17.97 dB
+      TXFFE 1265/1584  best=17.97 dB
+      TXFFE 1423/1584  best=17.97 dB
+      TXFFE 1581/1584  best=17.97 dB
+      TXFFE 1/1584  best=17.97 dB
+      TXFFE 159/1584  best=17.97 dB
+      TXFFE 317/1584  best=17.97 dB
+      TXFFE 475/1584  best=17.97 dB
+      TXFFE 633/1584  best=17.97 dB
+      TXFFE 791/1584  best=17.97 dB
+      TXFFE 949/1584  best=17.97 dB
+      TXFFE 1107/1584  best=17.97 dB
+      TXFFE 1265/1584  best=17.97 dB
+      TXFFE 1423/1584  best=17.97 dB
+      TXFFE 1581/1584  best=17.97 dB
+    CTLE 6/21  g_dc=-15.00  best_FOM=17.97 dB
+      TXFFE 1/1584  best=17.97 dB
+      TXFFE 159/1584  best=17.97 dB
+      TXFFE 317/1584  best=17.97 dB
+      TXFFE 475/1584  best=17.97 dB
+      TXFFE 633/1584  best=17.97 dB
+      TXFFE 791/1584  best=17.97 dB
+      TXFFE 949/1584  best=17.97 dB
+      TXFFE 1107/1584  best=17.97 dB
+      TXFFE 1265/1584  best=17.97 dB
+      TXFFE 1423/1584  best=17.97 dB
+      TXFFE 1581/1584  best=17.97 dB
+      TXFFE 1/1584  best=17.97 dB
+      TXFFE 159/1584  best=17.97 dB
+      TXFFE 317/1584  best=17.97 dB
+      TXFFE 475/1584  best=17.97 dB
+      TXFFE 633/1584  best=17.97 dB
+      TXFFE 791/1584  best=17.97 dB
+      TXFFE 949/1584  best=17.97 dB
+      TXFFE 1107/1584  best=17.97 dB
+      TXFFE 1265/1584  best=17.97 dB
+      TXFFE 1423/1584  best=17.97 dB
+      TXFFE 1581/1584  best=17.97 dB
+      TXFFE 1/1584  best=17.97 dB
+      TXFFE 159/1584  best=17.97 dB
+      TXFFE 317/1584  best=17.97 dB
+      TXFFE 475/1584  best=17.97 dB
+      TXFFE 633/1584  best=17.97 dB
+      TXFFE 791/1584  best=17.97 dB
+      TXFFE 949/1584  best=17.97 dB
+      TXFFE 1107/1584  best=17.97 dB
+      TXFFE 1265/1584  best=17.97 dB
+      TXFFE 1423/1584  best=17.97 dB
+      TXFFE 1581/1584  best=17.97 dB
+      TXFFE 1/1584  best=17.97 dB
+      TXFFE 159/1584  best=17.97 dB
+      TXFFE 317/1584  best=17.97 dB
+      TXFFE 475/1584  best=17.97 dB
+      TXFFE 633/1584  best=17.97 dB
+      TXFFE 791/1584  best=17.97 dB
+      TXFFE 949/1584  best=17.97 dB
+      TXFFE 1107/1584  best=17.97 dB
+      TXFFE 1265/1584  best=17.97 dB
+      TXFFE 1423/1584  best=17.97 dB
+      TXFFE 1581/1584  best=17.97 dB
+      TXFFE 1/1584  best=17.97 dB
+      TXFFE 159/1584  best=17.97 dB
+      ** new best FOM = 18.005 dB (CTLE 6, TXFFE 198, itick=5)
+      ** new best FOM = 18.017 dB (CTLE 6, TXFFE 198, itick=6)
+      TXFFE 317/1584  best=18.02 dB
+      TXFFE 475/1584  best=18.02 dB
+      TXFFE 633/1584  best=18.02 dB
+      TXFFE 791/1584  best=18.02 dB
+      TXFFE 949/1584  best=18.02 dB
+      TXFFE 1107/1584  best=18.02 dB
+      TXFFE 1265/1584  best=18.02 dB
+      TXFFE 1423/1584  best=18.02 dB
+      TXFFE 1581/1584  best=18.02 dB
+      TXFFE 1/1584  best=18.02 dB
+      TXFFE 159/1584  best=18.02 dB
+      TXFFE 317/1584  best=18.02 dB
+      TXFFE 475/1584  best=18.02 dB
+      TXFFE 633/1584  best=18.02 dB
+      TXFFE 791/1584  best=18.02 dB
+      TXFFE 949/1584  best=18.02 dB
+      TXFFE 1107/1584  best=18.02 dB
+      TXFFE 1265/1584  best=18.02 dB
+      TXFFE 1423/1584  best=18.02 dB
+      TXFFE 1581/1584  best=18.02 dB
+      TXFFE 1/1584  best=18.02 dB
+      TXFFE 159/1584  best=18.02 dB
+      TXFFE 317/1584  best=18.02 dB
+      TXFFE 475/1584  best=18.02 dB
+      TXFFE 633/1584  best=18.02 dB
+      TXFFE 791/1584  best=18.02 dB
+      TXFFE 949/1584  best=18.02 dB
+      TXFFE 1107/1584  best=18.02 dB
+      TXFFE 1265/1584  best=18.02 dB
+      TXFFE 1423/1584  best=18.02 dB
+      TXFFE 1581/1584  best=18.02 dB
+    CTLE 7/21  g_dc=-14.00  best_FOM=18.02 dB
+      TXFFE 1/1584  best=18.02 dB
+      TXFFE 159/1584  best=18.02 dB
+      TXFFE 317/1584  best=18.02 dB
+      TXFFE 475/1584  best=18.02 dB
+      TXFFE 633/1584  best=18.02 dB
+      TXFFE 791/1584  best=18.02 dB
+      TXFFE 949/1584  best=18.02 dB
+      TXFFE 1107/1584  best=18.02 dB
+      TXFFE 1265/1584  best=18.02 dB
+      TXFFE 1423/1584  best=18.02 dB
+      TXFFE 1581/1584  best=18.02 dB
+      TXFFE 1/1584  best=18.02 dB
+      TXFFE 159/1584  best=18.02 dB
+      TXFFE 317/1584  best=18.02 dB
+      TXFFE 475/1584  best=18.02 dB
+      TXFFE 633/1584  best=18.02 dB
+      TXFFE 791/1584  best=18.02 dB
+      TXFFE 949/1584  best=18.02 dB
+      TXFFE 1107/1584  best=18.02 dB
+      TXFFE 1265/1584  best=18.02 dB
+      TXFFE 1423/1584  best=18.02 dB
+      TXFFE 1581/1584  best=18.02 dB
+      TXFFE 1/1584  best=18.02 dB
+      TXFFE 159/1584  best=18.02 dB
+      TXFFE 317/1584  best=18.02 dB
+      TXFFE 475/1584  best=18.02 dB
+      TXFFE 633/1584  best=18.02 dB
+      TXFFE 791/1584  best=18.02 dB
+      TXFFE 949/1584  best=18.02 dB
+      TXFFE 1107/1584  best=18.02 dB
+      TXFFE 1265/1584  best=18.02 dB
+      TXFFE 1423/1584  best=18.02 dB
+      TXFFE 1581/1584  best=18.02 dB
+      TXFFE 1/1584  best=18.02 dB
+      TXFFE 159/1584  best=18.02 dB
+      TXFFE 317/1584  best=18.02 dB
+      TXFFE 475/1584  best=18.02 dB
+      TXFFE 633/1584  best=18.02 dB
+      TXFFE 791/1584  best=18.02 dB
+      TXFFE 949/1584  best=18.02 dB
+      TXFFE 1107/1584  best=18.02 dB
+      TXFFE 1265/1584  best=18.02 dB
+      TXFFE 1423/1584  best=18.02 dB
+      TXFFE 1581/1584  best=18.02 dB
+      TXFFE 1/1584  best=18.02 dB
+      TXFFE 159/1584  best=18.02 dB
+      ** new best FOM = 18.034 dB (CTLE 7, TXFFE 198, itick=6)
+      TXFFE 317/1584  best=18.03 dB
+      TXFFE 475/1584  best=18.03 dB
+      TXFFE 633/1584  best=18.03 dB
+      TXFFE 791/1584  best=18.03 dB
+      TXFFE 949/1584  best=18.03 dB
+      TXFFE 1107/1584  best=18.03 dB
+      TXFFE 1265/1584  best=18.03 dB
+      TXFFE 1423/1584  best=18.03 dB
+      TXFFE 1581/1584  best=18.03 dB
+      TXFFE 1/1584  best=18.03 dB
+      TXFFE 159/1584  best=18.03 dB
+      TXFFE 317/1584  best=18.03 dB
+      TXFFE 475/1584  best=18.03 dB
+      TXFFE 633/1584  best=18.03 dB
+      TXFFE 791/1584  best=18.03 dB
+      TXFFE 949/1584  best=18.03 dB
+      TXFFE 1107/1584  best=18.03 dB
+      TXFFE 1265/1584  best=18.03 dB
+      TXFFE 1423/1584  best=18.03 dB
+      TXFFE 1581/1584  best=18.03 dB
+      TXFFE 1/1584  best=18.03 dB
+      TXFFE 159/1584  best=18.03 dB
+      TXFFE 317/1584  best=18.03 dB
+      TXFFE 475/1584  best=18.03 dB
+      TXFFE 633/1584  best=18.03 dB
+      TXFFE 791/1584  best=18.03 dB
+      TXFFE 949/1584  best=18.03 dB
+      TXFFE 1107/1584  best=18.03 dB
+      TXFFE 1265/1584  best=18.03 dB
+      TXFFE 1423/1584  best=18.03 dB
+      TXFFE 1581/1584  best=18.03 dB
+    CTLE 8/21  g_dc=-13.00  best_FOM=18.03 dB
+      TXFFE 1/1584  best=18.03 dB
+      TXFFE 159/1584  best=18.03 dB
+      TXFFE 317/1584  best=18.03 dB
+      TXFFE 475/1584  best=18.03 dB
+      TXFFE 633/1584  best=18.03 dB
+      TXFFE 791/1584  best=18.03 dB
+      TXFFE 949/1584  best=18.03 dB
+      TXFFE 1107/1584  best=18.03 dB
+      TXFFE 1265/1584  best=18.03 dB
+      TXFFE 1423/1584  best=18.03 dB
+      TXFFE 1581/1584  best=18.03 dB
+      TXFFE 1/1584  best=18.03 dB
+      TXFFE 159/1584  best=18.03 dB
+      TXFFE 317/1584  best=18.03 dB
+      TXFFE 475/1584  best=18.03 dB
+      TXFFE 633/1584  best=18.03 dB
+      TXFFE 791/1584  best=18.03 dB
+      TXFFE 949/1584  best=18.03 dB
+      TXFFE 1107/1584  best=18.03 dB
+      TXFFE 1265/1584  best=18.03 dB
+      TXFFE 1423/1584  best=18.03 dB
+      TXFFE 1581/1584  best=18.03 dB
+      TXFFE 1/1584  best=18.03 dB
+      TXFFE 159/1584  best=18.03 dB
+      TXFFE 317/1584  best=18.03 dB
+      TXFFE 475/1584  best=18.03 dB
+      TXFFE 633/1584  best=18.03 dB
+      TXFFE 791/1584  best=18.03 dB
+      TXFFE 949/1584  best=18.03 dB
+      TXFFE 1107/1584  best=18.03 dB
+      TXFFE 1265/1584  best=18.03 dB
+      TXFFE 1423/1584  best=18.03 dB
+      TXFFE 1581/1584  best=18.03 dB
+      TXFFE 1/1584  best=18.03 dB
+      TXFFE 159/1584  best=18.03 dB
+      TXFFE 317/1584  best=18.03 dB
+      TXFFE 475/1584  best=18.03 dB
+      TXFFE 633/1584  best=18.03 dB
+      TXFFE 791/1584  best=18.03 dB
+      TXFFE 949/1584  best=18.03 dB
+      TXFFE 1107/1584  best=18.03 dB
+      TXFFE 1265/1584  best=18.03 dB
+      TXFFE 1423/1584  best=18.03 dB
+      TXFFE 1581/1584  best=18.03 dB
+      TXFFE 1/1584  best=18.03 dB
+      TXFFE 159/1584  best=18.03 dB
+      ** new best FOM = 18.051 dB (CTLE 8, TXFFE 198, itick=5)
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 9/21  g_dc=-12.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      ** new best FOM = 18.054 dB (CTLE 9, TXFFE 198, itick=5)
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 10/21  g_dc=-11.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 11/21  g_dc=-10.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 12/21  g_dc=-9.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 13/21  g_dc=-8.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 14/21  g_dc=-7.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 15/21  g_dc=-6.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 16/21  g_dc=-5.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 17/21  g_dc=-4.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 18/21  g_dc=-3.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 19/21  g_dc=-2.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 20/21  g_dc=-1.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+    CTLE 21/21  g_dc=0.00  best_FOM=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+      TXFFE 1/1584  best=18.05 dB
+      TXFFE 159/1584  best=18.05 dB
+      TXFFE 317/1584  best=18.05 dB
+      TXFFE 475/1584  best=18.05 dB
+      TXFFE 633/1584  best=18.05 dB
+      TXFFE 791/1584  best=18.05 dB
+      TXFFE 949/1584  best=18.05 dB
+      TXFFE 1107/1584  best=18.05 dB
+      TXFFE 1265/1584  best=18.05 dB
+      TXFFE 1423/1584  best=18.05 dB
+      TXFFE 1581/1584  best=18.05 dB
+  COM_dB = 8.88143
+  VEO_mV = 20.1031
+  VEC_dB = 3.87219
+  FOM_ILD = 0.0855281
+  ICN_mV = 0
+  ERL11 = 14.6472
+  ERL22 = 13.3553
+  Z11est = 102.403
+  Z22est = 102.793

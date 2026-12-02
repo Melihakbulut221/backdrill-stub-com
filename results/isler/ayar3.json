@@ -1,0 +1,2 @@
+{"c_ra375": {"board": "host30", "stub": 0.0, "mesh": 20.0, "exc_list": [1], "nrts": 16000},
+ "c_ra450": {"board": "host30", "stub": 0.0, "mesh": 20.0, "ra": 450.0, "exc_list": [1], "nrts": 16000}}

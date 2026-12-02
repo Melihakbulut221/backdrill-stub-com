@@ -1,0 +1,305 @@
+\documentclass[journal,10pt]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{url}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+\usepackage{textcomp}
+\sisetup{detect-all, per-mode=symbol, text-micro=\textmu}
+\DeclareSIUnit{\ohm}{\ensuremath{\Omega}}
+\hypersetup{pdftitle={Residual Back-Drill Via Stubs and the 802.3dj Channel Operating Margin: An Open 3-D FDTD Study Benchmarked Against Measured Stub Resonances}, pdfauthor={Hasan Melih Akbulut}, pdfkeywords={back-drilling, via stub, channel operating margin, IEEE 802.3dj, 224G, PAM4, FDTD, openEMS, effective return loss, signal integrity}}
+
+\input{sayilar}
+\begin{document}
+\title{Residual Back-Drill Via Stubs and the 802.3dj Channel Operating Margin: An Open 3-D FDTD Study Benchmarked Against Measured Stub Resonances}
+\author{Hasan~Melih~Akbulut%
+\thanks{H.~M. Akbulut is an independent researcher working in PCB and high-speed digital design. Correspondence: \texttt{melihakbulut92@gmail.com}.}%
+\thanks{Preprint, 2 December 2026. Code and data: \url{https://github.com/Melihakbulut221/backdrill-stub-com}.}}
+\maketitle
+
+\begin{abstract}
+How much residual via stub can a 212.5\,Gb/s PAM4 lane afford after back-drilling, and what does the depth tolerance of the drill cost? A differential via from the top surface to a routing layer 1.6\,mm deep in a 30-layer host board is modelled with the open-source FDTD solver openEMS, the residual stub is swept from 0 to 15.7\,mil and to the full 1.3\,mm, and the vias are embedded in IEEE 802.3dj channels evaluated with an open-source port of the COM reference code. The set-up is checked against closed-form port-line impedances, a three-level grid study and an independent electrostatic solution, and benchmarked without fitted parameters against published measured stub resonances of a back-drilled test board: the four back-drilled coupons that resonate inside the 40\,GHz measurement band are reproduced within $-2.7$ to $+4.6$\,\%, while the coupon without back-drill is over-predicted by 17\,\%. Stubs up to 11.8\,mil do not resonate below 90\,GHz; they act as a shunt capacitance growing by about 0.15\,fF per \textmu m (20--26\,fF at 6.6\,mil), and their loss at 53\,GHz grows roughly with the square of the stub length. For this via, whose flush reflection at the Nyquist frequency is high ($|S_{dd11}| = -7.3$\,dB) and whose absolute results carry a grid uncertainty of at least 20\,\%, the COM of an 8-in host channel falls by 0.12, 0.31, 0.54 and 1.39\,dB at 3.9, 6.6, 7.9 and 11.8\,mil; in a Task Force channel extended by a short via--via segment the loss is 1.5--2.5 times larger, ERL reacts more strongly than COM in the 8-in channel, and the two vias of a channel are not additive (two 15.7-mil stubs cost five times one). The Task Force assumption of 4\,$\pm$\,2\,mil costs 0.11\,dB of COM in the median and 0.19\,dB at the 5th percentile in the 8-in channel, about twice that in the Task Force context. Seven of ten hypotheses written before the runs failed. Geometry, code and data are released.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Back-drilling, via stub, channel operating margin (COM), IEEE 802.3dj, 224 Gb/s, PAM4, FDTD, openEMS, effective return loss (ERL), printed circuit board, signal integrity, model benchmarking.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{A}{t} 212.5\,Gb/s PAM4 per lane (IEEE P802.3dj, Nyquist frequency 53.125\,GHz) the plated-through via that takes a host-board signal from a BGA ball or a press-fit pin down to an inner routing layer is one of the largest discontinuities left in the channel. The part of the barrel below the routing layer, the stub, is removed by back-drilling, but a residual stub always remains: the drill must stop short of the routing layer (``must not cut'') and its depth scatters from board to board. How long that residual stub may be, and how much the depth tolerance of the back-drill process matters, is therefore a practical design and procurement question for every 224G host board.
+
+The guidance available today comes from industry contributions and is consistent in its numbers but thin in its evidence. An Intel contribution to IEEE P802.3df recommends a stub below 6\,mil for 224G PAM4 and requires it below 8\,mil, noting that an 8-mil stub resonates close to 65\,GHz~\cite{li2203}. A 2024 measurement study on a 32-layer board advises a ``premium'' back-drill under 6\,mil above 50\,GHz~\cite{furniturewala2024}. The 802.3dj Task Force channel models assume a 6-mil stub, written as ``4\,mil $\pm$ 2\,mil''~\cite{mellitz2303,gore2310}, and the same contributors list back-drilling asymmetry between the two legs of a pair as an open question~\cite{gore2310}. The COM reference host model represents the BGA ball by 0.04\,pF and the via transition by an additional lumped capacitance $C_0$ whose value (0 or 29\,fF) was still debated in 2024, with $C_0=0$ recommended~\cite{ran2407}; the residual stub enters COM only through whatever channel S-parameters are supplied. We found no public study that links a residual-stub length, or a back-drill depth distribution, to the channel operating margin (COM) at 212.5\,Gb/s with a disclosed geometry.
+
+Two physical facts make the question less simple than a quarter-wave rule. First, the quarter-wave estimate $f = c/(4s\sqrt{\varepsilon_r})$ places the null of an 8-mil stub near 200\,GHz, three times higher than the 65\,GHz quoted above; for short stubs the capacitance of the stub and of the plane openings it crosses dominates the response~\cite{fan2014}. Second, a stub far below its resonance still acts as a shunt capacitance that adds reflection, and at 53\,GHz a few femtofarads matter. Both effects depend on the local geometry (drill, antipad, plane spacing, return vias), so a credible answer needs a three-dimensional field solution of a documented structure, a check of that solution against measurement, and a channel-level metric.
+
+This paper provides such an answer with open tools. We model a differential via in a 30-layer host board with the open-source finite-difference time-domain (FDTD) solver openEMS~\cite{liebig2013}, verify the port lines against closed-form results, check the discretisation by a three-level grid refinement, and benchmark the solver set-up against published \emph{measured} stub resonances of a back-drilled test board~\cite{ippich2013}. The via S-parameters are then embedded in 802.3dj channels and evaluated with an open-source port of the COM reference code~\cite{sicopr}, and back-drill depth tolerances are propagated to COM distributions. Ten hypotheses were written down before the main runs; Table~\ref{tab:hyp} reports which survived, together with the deviations from the original plan.
+
+Related work. Physics-based via models~\cite{rimolo2009,zhang2010,fan2014,li2023tsipi} and full-wave studies with commercial solvers~\cite{steenbergen2021,li2023emc,tsintsadze2025} describe via stubs and return paths in detail, back-drill stub prediction~\cite{zhang2010edaps} and lateral back-drill mis-registration~\cite{gao2018} have been studied, and measured stub data exist for thick backplanes at low frequency~\cite{simonovich2011}, as a sweep up to 40\,GHz~\cite{ippich2013}, and for three stub lengths up to 70\,GHz~\cite{furniturewala2024}. None of these combines a released geometry, an open solver, convergence evidence and 802.3dj COM, and none treats the depth tolerance statistically. This is the fourth study in a series on 224G host-board effects~\cite{akbulut2026fw,akbulut2026fext,akbulut2026tol}; the earlier ones treated the stripline cross-section only.
+
+\section{Structures and Method}
+\subsection{Host-board via}
+The host structure is patterned on the 802.3dj host channel of~\cite{mellitz2303,gore2310} (30 copper layers, routing at 1.6\,mm depth), with three simplifications: thinner layers (the routing layer is L17 instead of L11, so the board is 2.9\,mm thick), a loosely coupled 100\,\si{\ohm} pair instead of 92.5\,\si{\ohm}, and a straight trace exit instead of a real breakout. Our stack has 29 dielectric layers of 100\,\si{\micro\metre} ($\varepsilon_r = 3.4$, $\tan\delta = 0.002$ at 53.125\,GHz), even layers L2--L28 are ground planes, odd inner layers are signal layers with no copper in the via field, L1 and L30 are ground pours. The routing layer L17 lies between the planes L16 and L18 ($b = 200$\,\si{\micro\metre}). A differential pair of plated vias at 1.0\,mm pitch (finished barrel diameter 250\,\si{\micro\metre}) runs from the top surface to L17; a zero-thickness stripline of width 115\,\si{\micro\metre} leaves each via on L17 (single-line impedance 50.4\,\si{\ohm} by Cohn's formula~\cite{cohn1954}, so the loosely coupled pair is close to 100\,\si{\ohm} differential). Each signal via has 225\,\si{\micro\metre}-radius pads on L1 and L17, a 375\,\si{\micro\metre}-radius antipad on every plane, and six return vias (250\,\si{\micro\metre}) on a 600\,\si{\micro\metre}-radius ring at $22.5^\circ + k\cdot45^\circ$, leaving the trace exit free (Fig.~\ref{fig:geom}).
+Below L17 the barrel ends after a residual stub $s$; under it, a back-drill hole 450\,\si{\micro\metre} in diameter (air) reaches the bottom surface. Non-functional pads are removed. The flush case $s=0$ ends the barrel at the L17 pad; ``full'' is the unbackdrilled via, whose stub runs 1.3\,mm to the bottom surface and keeps its bottom pad.
+
+The top of the via is fed by a 50\,\si{\ohm} air coaxial line whose inner conductor continues the barrel and whose outer conductor lands on the L1 pour; it stands in for a BGA ball or press-fit pin, as in the 3-D via studies of~\cite{tsintsadze2025}, and its reference plane is 0.25\,mm above the pad. The differential (odd) mode is obtained with a perfect-electric symmetry wall midway between the two vias, so each simulation holds one via and one stripline; because the structure is symmetric there is no mode conversion, and the COM four-port is assembled with $S_{cc}=S_{dd}$ (Section~\ref{sec:com}).
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/geometri.pdf}
+\caption{Host via model (a nominal residual stub $s = 150$\,\si{\micro\metre} shown). (a) Side view through the via axis: ground planes on even layers, routing layer L17 at 1.6\,mm, back-drill hole below the stub, coaxial feed on top. (b) Top view of the half model: odd-mode symmetry wall, antipad, return-via ring and the L17 stripline.}
+\label{fig:geom}
+\end{figure*}
+
+\subsection{Solver, ports and discretisation}
+openEMS~\cite{liebig2013} (v0.37.0-87, CSXCAD v0.7.0-11) solves Maxwell's equations by FDTD on a graded Cartesian grid, built from source in an Ubuntu 24.04 virtual machine on an Apple-silicon laptop. Metal is perfectly conducting and zero-thickness for planes and traces; the dielectric loss is a constant conductivity fitted to $\tan\delta$ at 53.125\,GHz (0.002; for the benchmark board 0.012 at 10\,GHz), so the effective loss tangent falls as $1/f$ away from that frequency and the permittivity is not dispersive. The excitation is a Gaussian pulse covering 0--120\,GHz; the domain is closed by 8-cell PMLs on every outer face except the symmetry wall. Port~1 is openEMS's coaxial port and port~2 its stripline port (voltage and current probes, transmission-line extraction of the line impedance and propagation constant); S-parameters are referenced to 50\,\si{\ohm} per line. The production grid has 30\,\si{\micro\metre} cells around the vias (smallest cell 17.6\,\si{\micro\metre} after merging lines closer than 0.55 cells), three cells per 100\,\si{\micro\metre} dielectric layer and at most 60\,\si{\micro\metre} elsewhere ($\lambda/23$ at 120\,GHz in the dielectric), about $5\times10^5$ cells for the half model; the zero-thickness strip edges follow openEMS's one-third/two-thirds rule. The stub end snaps to a grid plane, so the residual stubs of the sweep are 0, 66.7, 100, 166.7, 200, 300 and 400\,\si{\micro\metre} (0, 2.6, 3.9, 6.6, 7.9, 11.8 and 15.7\,mil; the targets 50 and 150\,\si{\micro\metre} moved to the nearest grid plane) and full; all results are reported at the simulated length. Runs stop at an energy decay of $-40$\,dB or after a fixed number of steps (14\,000 on the production grid); runs that stopped on the step limit are listed in Section~\ref{sec:ver}. Resonance frequencies are read on the output frequency grid (100\,MHz host, 37.5\,MHz benchmark board).
+
+Because openEMS assigns each grid edge to a material by its geometry, a gap narrower than a cell can short two conductors. Before every run we therefore dump the perfect-conductor edges of the voxelised model and check by graph connectivity that the signal net (coaxial inner conductor, barrel, pads, strip) is not connected to the ground net. This check found a real short in an early version of the benchmark model (a 45\,\si{\micro\metre} pad-to-pour gap on 40\,\si{\micro\metre} cells). The extracted via S-parameters are passive within 0.7\,\% below 90\,GHz (largest singular value 1.007) and within 8\,\% at 90--100\,GHz, and reciprocal within 1.4\,\% below 53\,GHz; they are used as computed, and below 50\,MHz the lowest computed value is held.
+
+\subsection{Verification and measurement benchmark}
+Verification has two parts. (i) Port lines: the stripline and coaxial impedances extracted by openEMS are compared with Cohn's exact result~\cite{cohn1954}, with our own 2-D finite-difference solver~\cite{akbulut2026fext} and with $60\ln(r_o/r_i)$. (ii) Discretisation: the flush and 200\,\si{\micro\metre} cases are computed with fine cells of 45, 30 and 20\,\si{\micro\metre} (ratio 1.5, with 2, 3 and 4 cells per dielectric layer), and the three-level values are reported for $|S_{dd21}|$ and $|S_{dd11}|$ at 53.125\,GHz, for the stub loss and for the stub resonance; Roache's grid convergence index~\cite{roache1994} is quoted only where the sequence is monotone.
+
+The benchmark against measurement uses the only back-drill sweep we found whose stack-up, stub lengths and resonance frequencies are all published: Ippich~\cite{ippich2013} measured single-ended launches on an 8-layer IS415 board (3.06\,mm) with a stripline on L3 and ten stub lengths (SE01--SE10, nine of them back-drilled from the bottom), four antipad diameters (50--90\,mil), 2.92\,mm compression-mount connectors and a 40\,GHz vector network analyser. Stub lengths were measured on cross-sections (both sides of each via are given), and an analysis of variance reports the mean resonance frequency per stub length over all antipads, panels and coupons. We rebuild that board from its stack-up table in openEMS (full model, no symmetry wall, since a single-ended port cannot sit on a symmetry plane; 50\,\si{\micro\metre} cells, about $4.7\times10^5$ cells), with the measured stub lengths, the mean (70\,mil) antipad, a finished hole of 300\,\si{\micro\metre}, a ring of eight return vias of 1.5\,mm radius and a stripline on L3 (47.0\,\si{\ohm} extracted, 47.6\,\si{\ohm} measured on the coupons), and we read the resonance as the minimum of $|S_{21}|$ between 3 and 45\,GHz. The permittivities are the 1\,GHz values of the table; the permittivity of the thick 8$\times$7628 core is blank in the published table, and we use 3.8, the value of the other cores. Two simplifications were made in the main set: the outer prepregs were modelled with 218\,\si{\micro\metre}, the table's value for the inner prepregs, instead of 240\,\si{\micro\metre}, and L3 was centred between L2 and L4 (240.5\,\si{\micro\metre} each instead of about 233 and 248\,\si{\micro\metre}) so that the stripline port is symmetric; their effect is checked on SE10 below. The drill diameter, pad sizes and the return-via layout of the coupon are not published; we bracket only the drill (finished hole 250 and 350\,\si{\micro\metre}) and take the antipad effect from the measured analysis of variance itself (mean resonance 27.0\,GHz at 50\,mil to 29.6\,GHz at 90\,mil~\cite{ippich2013}); the return-via ring and the pads are not varied. Because the stub end snaps to the grid, the simulated stub differs from the measured one by up to 25\,\si{\micro\metre}; we compare at the measured length by log--log interpolation of the simulated $f_r(s)$. The two shortest stubs resonate at the edge of the 40\,GHz measurement range and are excluded from the comparison. The resonance frequencies were digitised from the published figure (reading uncertainty about $\pm$0.3\,GHz).
+
+\subsection{Channels and COM}\label{sec:com}
+COM is computed with SiCoPR~1.3.0~\cite{sicopr}, the 802.3dj CA/KR configuration (Annex 178A, package A, case~1, threshold 3\,dB) used in~\cite{akbulut2026tol}, with its built-in host PCB model switched off (``Include PCB'' = 0, $C_0 = C_1 = 0$); the code agrees with the reference COM implementation to about $10^{-13}$\,dB on its examples~\cite{sicopr}. The effective return loss (ERL) is computed by the same code. Two channel contexts are used. \emph{Host channel}: via--stripline--via, with the trace modelled as a 50\,\si{\ohm} line with Djordjevic--Sarkar dielectric~\cite{djordjevic2001} ($\varepsilon_r = 3.4$, $\tan\delta = 0.002$ at 53.125\,GHz, the FDTD values) and a causal skin-effect term scaled to a total loss of 1.5\,dB/in at 53.125\,GHz (the host trace loss of~\cite{gore2310}); trace lengths 3, 8 and 13\,in between via axes, no crosstalk. \emph{Task Force channel}: the 802.3dj CR channel of~\cite{akinwale2311} (VendorX, 22\,dB cable), evaluated with the same KR workbook as a proxy (COM 3.51\,dB without and 2.90\,dB with its five aggressors, i.e.\ already below the threshold), extended at the receive side by a via--1\,in--via host segment through which every aggressor also passes, as in~\cite{akbulut2026fext,akbulut2026tol}. The odd-mode two-port of the via is placed with its coaxial port towards the package and its stripline port towards the trace; the trace length between the via axis and the stripline reference plane (1.3\,mm) is subtracted from the line model.
+
+\subsection{Back-drill depth tolerance}
+A back-drill is specified by a target residual stub $s_0$ and a depth tolerance; the drill must not cut the routing layer. We model the realised stub as $s = s_0 + \epsilon$ with $\epsilon$ uniform or normal, independent for the two vias of a channel (transmit and receive side), and propagate it to COM through the COM values on the simulated stub grid (Section~\ref{sec:tol}). Whether the COM penalties of the two vias add is tested on a $5\times5$ grid of $(s_{tx}, s_{rx})$.
+
+\section{Results}
+\subsection{Verification}\label{sec:ver}
+\emph{Port lines.} On the production grid openEMS extracts a stripline impedance of \ZstripO\,\si{\ohm} (\ZstripErr\,\% from Cohn's \ZCohn\,\si{\ohm}~\cite{cohn1954}; our 2-D solver gives \ZFD\,\si{\ohm}) and a coaxial-line impedance of \ZcoaxO\,\si{\ohm} (\ZcoaxErr\,\% from 50\,\si{\ohm}, the staircased circles of the coaxial conductors). Referenced to 50\,\si{\ohm}, the coaxial-port mismatch alone reflects below $-30$\,dB. Runs that stopped on the step limit before the $-40$\,dB energy criterion: all benchmark-board runs (10\,000 steps, residual energy $-36$ to $-38$\,dB; the 350\,\si{\micro\metre}-drill run $-22$\,dB and the 250\,\si{\micro\metre} run $-32$\,dB), the full-stub host run ($-35.7$\,dB) and the 45\,\si{\micro\metre} convergence runs ($-38$\,dB).
+
+\emph{Grid convergence.} Table~\ref{tab:conv} lists the three grid levels. The sequences are not in the asymptotic range. $|S_{dd21}|$ at 53.125\,GHz moves from \ILflC\ to \ILflM\ to \ILflF\,dB on the flush via and from \ILstC\ to \ILstM\ to \ILstF\,dB with the 200\,\si{\micro\metre} stub as the cell shrinks from 45 to 30 to 20\,\si{\micro\metre}; the changes grow rather than shrink. The flush $|S_{dd11}|$ at 53.125\,GHz moves from $-8.0$ to $-7.3$ to $-6.4$\,dB, and the flush COM of the 8-in channel from 9.11 to 9.04\,dB (production to fine grid; 3-in: 7.18 to 6.69\,dB). The stub loss of the 200\,\si{\micro\metre} stub decreases monotonically, \dILC, \dILM, \dILF\,dB, but with an observed order of only 0.65; Roache's index for the fine value is 0.45\,dB (78\,\%) and the Richardson estimate 0.22\,dB, so the asymptotic stub loss may be well below the production value. Its first resonance is stable: 93.5, 97.4 and 98.3\,GHz. The pre-registered criterion (H4: $<0.05$\,dB on $|S_{dd21}|$ from the medium to the fine grid) is not met. The staircased circles of barrel, pads and antipads are the likely cause; on the production grid they are resolved by about 4, 7.5 and 12.5 cells per radius. We therefore treat all absolute values as uncertain by at least the production-to-fine change: about 0.2\,dB on $|S_{dd21}|$, 0.9\,dB on the flush $|S_{dd11}|$ and 16\,\% on the stub loss at 7.9\,mil, in either direction. The effect on COM is quantified in Section~\ref{sec:comres}.
+
+\begin{table}[!t]
+\caption{Grid levels (fine cell around the via / cells per 100\,\si{\micro\metre} layer) and results at 53.125\,GHz}
+\label{tab:conv}
+\centering
+\begin{tabular}{lccc}
+\toprule
+ & 45\,\si{\micro\metre}/2 & 30\,\si{\micro\metre}/3 & 20\,\si{\micro\metre}/4\\
+\midrule
+$|S_{dd21}|$ flush (dB) & \ILflC & \ILflM & \ILflF\\
+$|S_{dd21}|$, $s=200$\,\si{\micro\metre} (dB) & \ILstC & \ILstM & \ILstF\\
+stub loss $\Delta$IL, $s=200$ (dB) & \dILC & \dILM & \dILF\\
+$|S_{dd11}|$, $s=200$ (dB) & \RLstC & \RLstM & \RLstF\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Benchmark against measured stub resonances}
+Table~\ref{tab:ippich} and Fig.~\ref{fig:ippich} compare the openEMS model of the Ippich test board with the measured mean resonance frequencies. For the four back-drilled coupons that resonate inside the measured band (SE06--SE09, residual stubs 0.70--1.85\,mm), the simulated resonance at the measured stub length lies between $-2.7$\,\% and $+4.6$\,\% of the measurement, with no parameter adjusted to the data. Changing the finished hole from 300 to 250 or 350\,\si{\micro\metre} moves the SE07 resonance by up to 1.3\,\% (the 350\,\si{\micro\metre} run stopped with $-22$\,dB residual energy), comparable with the residual errors; the measured antipad effect (50 to 90\,mil) is about $\pm$5\,\% around the mean. Both resonances and their ratio to the quarter-wave estimate $f_{\rm TEM}$ follow the measurement: the measured ratio falls from 0.77 at 1.85\,mm to 0.62 at 0.70\,mm, the simulated one from 0.80 to 0.61. An earlier set on a 40\,\si{\micro\metre} grid (14\,000 steps) gives the same picture (SE06: 33.5\,GHz at a 720\,\si{\micro\metre} grid stub against 33.8\,GHz at 684\,\si{\micro\metre} on the 50\,\si{\micro\metre} grid). In that set the two shortest plotted coupons resonate at 41.9 (SE04) and 38.2\,GHz (SE05, $+0.5$\,\%), at or above the edge of the 40\,GHz analyser, where their measured means sit (39.1 and 38.0\,GHz); SE01--SE03 do not appear in the published figure.
+
+The unbackdrilled coupon SE10 is the exception. The first model ended the barrel without a pad and gave 13.3\,GHz against 10.9\,GHz measured ($+22$\,\%); adding the bottom pad that a through via always has gives 12.7\,GHz ($+17$\,\%). Using the published 240\,\si{\micro\metre} for the outer prepregs instead of 218\,\si{\micro\metre} (12.6\,GHz, $-0.9$\,\%; for SE06--SE09 this changes only the section above L2, so a smaller effect is expected), raising the unknown core permittivity to 4.4 (12.3\,GHz) or adding a non-functional pad on the unused layer L6 (12.1\,GHz) does not close the gap. We report SE10 as unexplained; its stub, unlike the others, runs through the whole thick core and both lower plane pairs, so an error in the core permittivity or in the layout of the lower layers affects it most, and the same permittivity change moves SE09 from $+4.6$ to about $-0.6$\,\%; a dispersive permittivity, lower above 1\,GHz, would instead raise all simulated resonances by a few percent.
+
+\begin{table*}[!t]
+\caption{Stub resonance of the Ippich test board~\cite{ippich2013}: measurement vs.\ openEMS}
+\label{tab:ippich}
+\centering
+\begin{tabular}{lrrrrrrrr}
+\toprule
+coupon & $s$ meas.\ (\si{\micro\metre}) & $s$ grid (\si{\micro\metre}) & $f_r$ meas.\ (GHz) & $f_r$ sim.\ (GHz) & sim.\ at meas.\ $s$ (GHz) & error (\%) & drill band (GHz) & $f_{\rm TEM}$ (GHz)\\
+\midrule
+SE06 & 704 & 684 & 34.2 & 33.8 & 33.3 & \ensuremath{-}2.7 & -- & 55.0 \\
+SE07 & 966 & 980 & 28.3 & 27.8 & 28.0 & \ensuremath{-}1.0 & 27.8--28.2 & 40.1 \\
+SE08 & 1222 & 1226 & 23.1 & 23.7 & 23.8 & \ensuremath{+}2.8 & -- & 31.7 \\
+SE09 & 1852 & 1867 & 16.0 & 16.6 & 16.7 & \ensuremath{+}4.6 & -- & 20.9 \\
+SE10 & full & 2460 & 10.9 & 12.7 & 12.7 & \ensuremath{+}16.6 & -- & 15.7 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/ippich.pdf}
+\caption{Stub resonance versus residual stub on the Ippich board: measurement~\cite{ippich2013} (filled: used; open: at the 40\,GHz limit of the analyser), openEMS, and the quarter-wave estimate.}
+\label{fig:ippich}
+\end{figure}
+
+\subsection{The residual stub in the host via}
+Table~\ref{tab:host} and Fig.~\ref{fig:sparam} summarise the sweep. The flush via already reflects strongly near the Nyquist frequency ($|S_{dd11}| = \RLflush$\,dB at 53.125\,GHz, $|S_{dd21}| = \ILflush$\,dB), and above 85\,GHz it is nearly opaque by itself ($|S_{dd21}| = -9.6$, $-17.0$ and $-20.1$\,dB at 90, 100 and 110\,GHz), a cut-off of this model that does not depend on the stub and that we attribute to higher-order modes of the coaxial-like via region (a cut-off near 109\,GHz is reported for a similar barrel and antipad in~\cite{tsintsadze2025}); the residual stub adds to the flush response monotonically. Per via, the stub loss at 53.125\,GHz is 0.14, 0.23, 0.50, 0.68, 1.58 and 3.43\,dB for stubs of 2.6, 3.9, 6.6, 7.9, 11.8 and 15.7\,mil, i.e.\ it grows roughly with the square of the stub length (a factor 15 from 3.9 to 15.7\,mil), as a shunt capacitance proportional to $s$ would produce through mismatch. At 26.6\,GHz the same stubs change the loss by less than 0.11\,dB. Only the 15.7-mil stub resonates below 90\,GHz, at 74.8\,GHz, i.e.\ at 0.74 of its quarter-wave frequency; between 90 and 120\,GHz, where the flush via is near cut-off, the stub-loss maxima of the 7.9 and 11.8-mil stubs lie at 97.4 and 93.7\,GHz (0.48 and 0.69 of $f_{\rm TEM}$); the full 1.3\,mm stub has its first null at 24.7\,GHz (0.79 of $f_{\rm TEM}$) and its third-harmonic null at 74\,GHz, while at 53.125\,GHz, between the two, its loss is no larger than the flush via's. For the stubs that matter at 224G the resonance is therefore far above the Nyquist frequency, and the penalty at 53\,GHz is that of a capacitive load rather than of a notch.
+
+The excess shunt capacitance extracted from the FDTD admittances (1--5\,GHz) grows almost linearly with the stub; its incremental slope between 66.7 and 400\,\si{\micro\metre} is 0.154\,fF/\si{\micro\metre}, within 3\,\% of the 0.158\,fF/\si{\micro\metre} of an independent axisymmetric electrostatic solution (two grid spacings agree to 0.2\,\%), while the FDTD values carry an offset of about $-3$\,fF and are therefore 7--31\,\% lower (Table~\ref{tab:host}). The electrostatic model has no pads, truncates the barrel 0.5\,mm above L17 and replaces the return-via ring and the symmetry wall by a grounded cylinder at 475\,\si{\micro\metre}; we read the agreement as a consistency check, not a validation. A 6.6-mil stub adds 19.8\,fF (FDTD) or 26.3\,fF (electrostatic) per line, comparable with the 29\,fF option for the via capacitance $C_0$ that the 802.3dj COM host model discussed in addition to the 40\,fF of the BGA ball (the recommended option was $C_0 = 0$)~\cite{ran2407}.
+
+\begin{table*}[!t]
+\caption{Host via versus residual stub (production grid). $\Delta$IL: stub loss per via relative to the flush via; $C_{\rm ex}$: excess shunt capacitance (FDTD, 1--5\,GHz) and the axisymmetric electrostatic estimate}
+\label{tab:host}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrrrrrrr}
+\toprule
+$s$ & $s$ & $\Delta$IL & $\Delta$IL & $|S_{dd11}|$ & $f_r$ & $f_{\rm TEM}$ & $f_r/f_{\rm TEM}$ & $C_{\rm ex}$ & $C_{\rm ex}$\\
+(\si{\micro\metre}) & (mil) & 26.6\,GHz & 53.1\,GHz & 53.1\,GHz & (GHz) & (GHz) & & FDTD & electrost.\\
+ & & (dB) & (dB) & (dB) & & & & (fF) & (fF)\\
+\midrule
+0 & 0.0 & -- & -- & \ensuremath{-}7.3 & -- & -- & -- & -- & 0.0 \\
+67 & 2.6 & \ensuremath{-}0.01 & 0.14 & \ensuremath{-}6.7 & -- & 610 & -- & 7.2 & 10.5 \\
+100 & 3.9 & \ensuremath{-}0.02 & 0.23 & \ensuremath{-}6.4 & -- & 406 & -- & 11.1 & 15.8 \\
+167 & 6.6 & \ensuremath{-}0.03 & 0.50 & \ensuremath{-}5.7 & -- & 244 & -- & 19.8 & 26.3 \\
+200 & 7.9 & \ensuremath{-}0.02 & 0.68 & \ensuremath{-}5.2 & -- & 203 & -- & 25.0 & 31.5 \\
+300 & 11.8 & 0.01 & 1.58 & \ensuremath{-}3.7 & -- & 135 & -- & 41.7 & 47.2 \\
+400 & 15.7 & 0.11 & 3.43 & \ensuremath{-}2.1 & 74.8 & 102 & 0.74 & 58.6 & 63.0 \\
+full & 51.2 & 13.91 & 0.04 & \ensuremath{-}7.8 & 24.7 & 31 & 0.79 & 229.9 & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/sparam.pdf}
+\caption{Odd-mode response of the host via for residual stubs 0--400\,\si{\micro\metre} and the full stub (production grid; dashed: 53.125\,GHz).}
+\label{fig:sparam}
+\end{figure*}
+
+\subsection{COM and ERL}\label{sec:comres}
+With flush vias the host channels reach COM = \COMflushThree, \COMflushEight\ and \COMflushThirteen\,dB at 3, 8 and 13\,in (the same configuration gives 9.56\,dB for the 8-in trace with ideal vias). The Task Force channel, which already fails the threshold with its own aggressors (2.90\,dB), falls to \COMflushTF\,dB with the added via--1\,in--via segment, a cost of 1.22\,dB for two flush vias of this return loss. Table~\ref{tab:com} and Fig.~\ref{fig:com} give the change with the residual stub when both vias carry the same stub. In the 8-in, 13-in and Task Force channels COM falls monotonically: by 0.06--0.15\,dB at 2.6\,mil, 0.12--0.23\,dB at 3.9\,mil, 0.31--0.59\,dB at 6.6\,mil, 0.54--0.85\,dB at 7.9\,mil, 1.4--2.2\,dB at 11.8\,mil and 2.5--4.6\,dB at 15.7\,mil; the full stub costs 14--18\,dB. The Task Force context loses about 1.5--2.5 times as much as the 8-in host channel; because its two vias are only 1\,in apart and its aggressors pass through the same vias, this factor cannot be attributed to its small margin alone. The 3-in channel is not monotonic ($-2.26$\,dB at 6.6\,mil but $-0.92$\,dB at 7.9\,mil, with the vertical eye opening jumping between 38 and 20\,mV): with little loss between the vias COM switches between equaliser and sampling solutions, and in this KR configuration, whose COM rises with length up to about 8\,in~\cite{akbulut2026tol}, we regard the 3-in values as unreliable.
+
+ERL falls with the stub in all channels. In the 8-in channel it drops from 15.8\,dB (flush) to 13.8, 11.2 and 9.2\,dB at 6.6, 11.8 and 15.7\,mil; there the change in dB is 2.7--10.5 times the change of COM (about 3--6 times for 6.6--11.8\,mil), whereas in the Task Force context ERL moves less than COM for stubs of 11.8\,mil and more. Since ERL and COM have different limits, these ratios only indicate which metric reacts more.
+
+\emph{Grid sensitivity of COM.} With the 20\,\si{\micro\metre} grid for both vias, the 200\,\si{\micro\metre} stub changes COM of the 8-in channel by $-0.65$\,dB instead of $-0.54$\,dB on the production grid, and that of the 3-in channel by $-0.92$\,dB on both grids, while the stub loss itself decreases on refinement (Section~\ref{sec:ver}). We therefore attach a two-sided uncertainty of at least 20\,\% to the $\Delta$COM values.
+
+\emph{The two vias are not additive.} Table~\ref{tab:grid} gives $\Delta$COM of the 8-in channel for all combinations of transmit- and receive-side stubs. One 15.7-mil stub costs 0.48--0.49\,dB on either side, two cost 2.46\,dB: five times one, and 2.5 times the sum of the single-sided costs (up to about 3.5 times at 7.9\,mil); the departure from additivity reaches \GridResid\,dB. The table is symmetric within 0.05\,dB, so it hardly matters on which side the longer stub sits. We do not identify the mechanism: an echo between the two vias would weaken with a longer trace, yet the 13-in penalties are as large as the 8-in ones (Table~\ref{tab:com}), so equaliser limits in COM are at least as likely a cause.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/com.pdf}
+\caption{(a) $\Delta$COM versus residual stub (both vias) for the three host channels and the Task Force channel with the added host segment (3-in values unreliable, see text). (b) ERL of the same channels.}
+\label{fig:com}
+\end{figure*}
+
+\begin{table}[!t]
+\caption{$\Delta$COM (dB) of the 8-in channel versus transmit-side (rows) and receive-side (columns) residual stub (\si{\micro\metre})}
+\label{tab:grid}
+\centering
+\begin{tabular}{rrrrrr}
+\toprule
+$s_{tx}\backslash s_{rx}$ & 0 & 100 & 200 & 300 & 400\\
+\midrule
+0 & \ensuremath{+}0.00 & \ensuremath{-}0.02 & \ensuremath{-}0.07 & \ensuremath{-}0.24 & \ensuremath{-}0.49 \\
+100 & \ensuremath{-}0.02 & \ensuremath{-}0.12 & \ensuremath{-}0.23 & \ensuremath{-}0.49 & \ensuremath{-}0.67 \\
+200 & \ensuremath{-}0.09 & \ensuremath{-}0.24 & \ensuremath{-}0.54 & \ensuremath{-}0.93 & \ensuremath{-}1.07 \\
+300 & \ensuremath{-}0.25 & \ensuremath{-}0.47 & \ensuremath{-}0.89 & \ensuremath{-}1.39 & \ensuremath{-}1.78 \\
+400 & \ensuremath{-}0.48 & \ensuremath{-}0.64 & \ensuremath{-}1.05 & \ensuremath{-}1.73 & \ensuremath{-}2.46 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{$\Delta$COM (dB) relative to the flush via, both vias with the same stub (TF+seg: Task Force CR channel with the added via--1\,in--via host segment), and ERL of the 8-in channel}
+\label{tab:com}
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{rrrrrrr}
+\toprule
+$s$ (\si{\micro\metre}) & mil & 3\,in & 8\,in & 13\,in & TF+seg & ERL 8\,in (dB)\\
+\midrule
+0 & 0.0 & \ensuremath{+}0.00 & \ensuremath{+}0.00 & \ensuremath{+}0.00 & \ensuremath{+}0.00 & 15.8 \\
+67 & 2.6 & \ensuremath{-}0.18 & \ensuremath{-}0.06 & \ensuremath{-}0.11 & \ensuremath{-}0.15 & 15.2 \\
+100 & 3.9 & \ensuremath{-}0.29 & \ensuremath{-}0.12 & \ensuremath{-}0.18 & \ensuremath{-}0.23 & 14.8 \\
+167 & 6.6 & \ensuremath{-}2.26 & \ensuremath{-}0.31 & \ensuremath{-}0.37 & \ensuremath{-}0.59 & 13.8 \\
+200 & 7.9 & \ensuremath{-}0.92 & \ensuremath{-}0.54 & \ensuremath{-}0.55 & \ensuremath{-}0.85 & 13.2 \\
+300 & 11.8 & \ensuremath{-}5.33 & \ensuremath{-}1.39 & \ensuremath{-}1.39 & \ensuremath{-}2.20 & 11.2 \\
+400 & 15.7 & \ensuremath{-}5.00 & \ensuremath{-}2.46 & \ensuremath{-}2.65 & \ensuremath{-}4.57 & 9.2 \\
+full & 51.2 & \ensuremath{-}17.51 & \ensuremath{-}18.27 & \ensuremath{-}17.77 & \ensuremath{-}14.35 & 4.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Back-drill depth tolerance}\label{sec:tol}
+Table~\ref{tab:tol} propagates depth tolerances to the 8-in channel through a bicubic spline of the $5\times5$ surface of Table~\ref{tab:grid}, with independent depth errors on the two vias and $2\times10^5$ samples (one seed for all rows). The spline reproduces the separate symmetric runs at 66.7 and 166.7\,\si{\micro\metre} within \SplineErr\,dB, which is a third of the small penalty at 66.7\,\si{\micro\metre}; the pre-registered one-dimensional model (monotone interpolation of the symmetric curve, penalties split evenly between the vias and added) gives the same order but differs by up to a factor of two for the smallest tolerances, so the table values are uncertain by about 0.02\,dB, besides the 20\,\% grid uncertainty and the 0.05--0.1\,dB step structure of COM. For a normal depth error the target stub is set to $3\sigma$, so that each via is cut into the routing layer with probability 0.13\,\% (0.27\,\% per channel; samples that cut are counted and removed); for a uniform error the target equals the half-width, so the drill never cuts. With the target tied to the tolerance in this way, most of the cost of a wider tolerance is the cost of the longer target stub. All penalties are relative to a flush via; relative to the 6-mil stub of the Task Force channel models, smaller stubs are a gain.
+
+The 4\,$\pm$\,2\,mil assumption of the 802.3dj channel models costs 0.11\,dB of COM in the median and 0.19\,dB at the 5th percentile in the 8-in channel (one-dimensional model: 0.13 and 0.20\,dB). The one-dimensional model, the only one available for the other channels, gives 0.18/0.27\,dB at 13\,in and 0.25/0.39\,dB in the Task Force context (3\,in: 0.53/1.36\,dB, unreliable). A $\pm$1-mil process costs 0.03\,dB in the median and 0.04--0.05\,dB at the 5th percentile in the 8-in channel; a $\pm$4-mil process 0.10--0.12\,dB in the median, 0.21 (normal) to 0.35\,dB (uniform) at the 5th percentile, and up to 0.7\,dB in the worst sample.
+
+\begin{table}[!t]
+\caption{COM penalty (dB) of back-drill depth tolerance, 8-in host channel, independent depth errors on the two vias; ``cut'': probability that either via is cut into the routing layer}
+\label{tab:tol}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+depth distribution of each via & cut (\%) & median & P5 & worst\\
+\midrule
+uniform 2--6 mil (Task Force) & 0.00 & \ensuremath{-}0.11 & \ensuremath{-}0.19 & \ensuremath{-}0.25 \\
+normal, target 1 mil, 3$\sigma$ = 1 mil & 0.30 & \ensuremath{-}0.03 & \ensuremath{-}0.04 & \ensuremath{-}0.07 \\
+uniform, 1 $\pm$ 1 mil & 0.00 & \ensuremath{-}0.03 & \ensuremath{-}0.05 & \ensuremath{-}0.06 \\
+normal, target 2 mil, 3$\sigma$ = 2 mil & 0.30 & \ensuremath{-}0.06 & \ensuremath{-}0.08 & \ensuremath{-}0.13 \\
+uniform, 2 $\pm$ 2 mil & 0.00 & \ensuremath{-}0.05 & \ensuremath{-}0.10 & \ensuremath{-}0.12 \\
+normal, target 3 mil, 3$\sigma$ = 3 mil & 0.30 & \ensuremath{-}0.09 & \ensuremath{-}0.12 & \ensuremath{-}0.32 \\
+uniform, 3 $\pm$ 3 mil & 0.00 & \ensuremath{-}0.07 & \ensuremath{-}0.17 & \ensuremath{-}0.26 \\
+normal, target 4 mil, 3$\sigma$ = 4 mil & 0.30 & \ensuremath{-}0.12 & \ensuremath{-}0.21 & \ensuremath{-}0.70 \\
+uniform, 4 $\pm$ 4 mil & 0.00 & \ensuremath{-}0.10 & \ensuremath{-}0.35 & \ensuremath{-}0.56 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion}
+\subsection{What the benchmark against measurement does and does not show}
+The openEMS model of the Ippich board reproduces the measured stub resonances of the four usable back-drilled coupons within \IpMaxErr\,\% (mean \IpMeanErr\,\%) without any fitted parameter: the stack-up, the measured stub lengths and the mean antipad are taken from the publication, and the unknown drill diameter moves the resonance by about as much as the residual errors (Table~\ref{tab:ippich}). The unbackdrilled coupon is over-predicted by 17\,\%, and we could not explain it. What this benchmark supports is the part of the method that matters for a stub: the port set-up, the voxelisation of a barrel ending inside a plane stack, the treatment of the back-drill hole and the extraction of a resonance from $|S_{21}|$, for single-ended launches with stubs of 0.7--1.85\,mm in an 8-layer board, at frequencies up to 40\,GHz. It does not establish the 53--120\,GHz behaviour of the 30-layer host via with stubs of a few mil, for which no disclosed measurement exists, nor the absolute return loss of that via; we therefore call it a benchmark, not a validation of the host results.
+
+\subsection{Why short stubs cost margin without resonating}\label{sec:why}
+For the stubs that back-drilling leaves (2.6--7.9\,mil) the first resonance of this via lies above 90\,GHz, where the COM receiver filter strongly attenuates and where the flush via itself is near cut-off; the 15.7-mil stub resonates at 74.8\,GHz. The penalty at 53\,GHz is that of a capacitive load: the excess capacitance grows almost linearly with the stub, the stub loss roughly with its square, as mismatch loss of a shunt capacitance would. The quarter-wave rule is therefore the wrong yardstick for 224G back-drill limits in both directions: it overstates the resonance frequency of short stubs (the measured ratio $f_r/f_{\rm TEM}$ falls from 0.77 to 0.62 as the stub shortens from 1.85 to 0.70\,mm, and the 8-mil stub of~\cite{li2203} resonates at about one third of its quarter-wave frequency if $\varepsilon_r \approx 3.4$), and a stub far below resonance still costs margin. The large spread between that 65\,GHz report and our 97\,GHz for the same stub length also shows that a resonance frequency quoted without the geometry does not transfer between designs; the capacitance per unit stub length, set mainly by barrel and antipad radii, is the quantity that does.
+
+The stub penalty is also not a property of the stub alone. Two stubs at the ends of one trace cost 2.5--3.5 times the sum of their single-sided costs, and the stub loss of the via (0.68\,dB at 7.9\,mil) is several times the mismatch loss of the same capacitance on a matched line (about 0.2\,dB), because it adds to the reflections the flush via already has. A better-matched base via should therefore show smaller penalties than Table~\ref{tab:com}.
+
+\subsection{Consequences for back-drill specifications}
+For this via, which reflects more than an optimised one, in an 8-in host channel, stubs up to 3.9\,mil cost at most 0.12\,dB of COM, 6.6--7.9\,mil cost 0.3--0.55\,dB, and 11.8\,mil costs 1.4\,dB (each with at least 20\,\% grid uncertainty); in the Task Force context with vias 1\,in apart the cost is 1.5--2.5 times larger. This supports the 6-mil recommendation of~\cite{li2203} as a point where the penalty is still a few tenths of a decibel, and it shows that an 8-mil limit~\cite{li2203} or the ``12 mil up to 35\,GHz'' class of~\cite{furniturewala2024} is not free at 53\,GHz. The 4\,$\pm$\,2\,mil assumption of the Task Force channels~\cite{mellitz2303,gore2310} costs about 0.1\,dB (median) to 0.2\,dB (5th percentile) in the 8-in channel and about twice that in the Task Force context, relative to a flush via. With the target tied to the tolerance (the drill must not cut the routing layer), a $\pm$1-mil process costs 0.04--0.05\,dB at the 5th percentile and a $\pm$4-mil process 0.21--0.35\,dB. In the 8-in channel ERL changes by several times more dB than COM, so in a specification that bounds ERL the residual stub may become binding before COM does; in the Task Force context this is not the case for long stubs.
+
+The excess capacitance of a 6.6-mil residual stub (20--26\,fF per line) is of the same order as the 29\,fF option for the via capacitance $C_0$ of the 802.3dj host model, which was finally recommended as zero~\cite{ran2407}; a lumped $C_0$ of that size would represent the stub's capacitive part, but not the interaction with the via's other discontinuities.
+
+\subsection{Comparison with the 70\,GHz measurement}
+Furniturewala and Ur~Rahman measured two-via coupons with 4.56, 8.36 and 12.35-mil stubs and report $|S_{21}|$ at 53\,GHz of $-6.80$, $-7.12$ and $-8.44$\,dB~\cite{furniturewala2024}, i.e.\ 0.32 and 1.64\,dB more loss for 8 and 12\,mil than for 4\,mil. Our rough two-via equivalents (twice the per-via stub loss at 3.9, 7.9 and 11.8\,mil, ignoring the interaction between the vias) are 0.89 and 2.70\,dB. The measured values are single-frequency markers on traces that ripple by about $\pm$0.5\,dB near 53\,GHz, and the stub lengths differ by up to 0.7\,mil. The trend agrees (the 12-mil step is several times the 8-mil step in both), the magnitudes differ by a factor 1.6--2.8; with the coupon geometry undisclosed and our base via less well matched, this is a consistency check only, and it suggests that our absolute penalties may be high.
+
+\subsection{Pre-registered hypotheses}
+Table~\ref{tab:hyp} lists the ten hypotheses written before the main runs with their original criteria, the outcome under those criteria and the deviations from the plan, all of which are logged with time stamps in the released notes. Three passed (H6, H9, H10) and seven failed, three of them in one of two parts. The failures are informative: short host stubs do not resonate as far below the quarter-wave frequency as one report suggests (H1), the staircased via is not grid-converged at 53\,GHz (H4), the port lines miss 2\,\% on the coaxial feed (H3), the 4-mil penalty in the 8-in channel slightly exceeds 0.1\,dB (H5), the two vias interact strongly (H7), and the Task Force tolerance costs slightly more than expected (H8).
+
+\begin{table*}[!t]
+\caption{Hypotheses written before the main runs (original criteria), outcomes, and deviations from the plan}
+\label{tab:hyp}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{0.03\textwidth}p{0.30\textwidth}p{0.28\textwidth}p{0.07\textwidth}p{0.22\textwidth}}
+\toprule
+ & Hypothesis (criterion) & Result & Outcome & Deviation\\
+\midrule
+H1 & Host stubs $\le$16\,mil resonating below 120\,GHz have $f_r/f_{\rm TEM}<0.6$, the ratio falls as $s$ decreases; full stub 0.6--0.9 & 7.9\,mil: 0.48; 11.8\,mil: 0.69; 15.7\,mil: 0.74 (falls with $s$); full: 0.79 & fail & resonance search in the text limited to 3--90\,GHz after the flush via was seen to be near cut-off above 90\,GHz\\
+H2 & Measured resonances reproduced within 10\,\% for $\ge$4 of 5 coupons; geometry band covers $\ge$4 & SE06--SE09: $-2.7$\ldots$+4.6$\,\%; SE10: $+16.6$\,\% (first model $+22$\,\%); band (drill only, SE07) 27.8--28.2 vs 28.3\,GHz & fail (2nd part) & band reduced to the drill; SE10 bottom pad added after the first result; grid 50\,\si{\micro\metre}\\
+H3 & Port lines within 2\,\% (stripline vs Cohn, coax vs 50\,\si{\ohm}) & stripline $-1.7$\,\%, coax $+3.0$\,\% & fail & --\\
+H4 & Medium$\to$fine grid at 53\,GHz, $s=200$\,\si{\micro\metre}: $|\Delta|S_{dd21}||<0.05$\,dB, $f_r$ change $<3$\,\%, $|\Delta|S_{dd11}||<1$\,dB & 0.11\,dB; 0.9\,\% (97.4$\to$98.3\,GHz); 0.28\,dB & fail (1st part) & grid levels 45/30/20 instead of 30/20/13.3 \si{\micro\metre}\\
+H5 & 8-in: $\Delta$COM(4\,mil) $>-0.1$\,dB, $\Delta$COM(12\,mil) $\le-0.5$\,dB, monotone & $-0.12$ (3.9\,mil), $-1.39$\,dB (11.8\,mil), monotone & fail (1st part) & stubs on the 30\,\si{\micro\metre} grid (3.9, 11.8\,mil)\\
+H6 & $|\Delta$ERL$|>|\Delta$COM$|$ for 0$\to$12\,mil (8\,in) & 4.6 vs 1.4\,dB & pass & --\\
+H7 & Two vias additive within 0.1\,dB on a $5\times5$ grid & departure up to 1.49\,dB & fail & --\\
+H8 & 4\,$\pm$\,2\,mil: P5 penalty $<0.2$\,dB and P95$-$P5 $<0.1$\,dB (8\,in) & planned 1-D model: 0.20, 0.14\,dB; 2-D spline: 0.19, 0.11\,dB & fail & 2-D spline added after H7 failed\\
+H9 & Excess capacitance of a 6-mil stub $<29$\,fF & 18\,fF (FDTD, interpolated), 24\,fF (electrostatic) & pass & --\\
+H10 & Two-via $\Delta$IL(4$\to$8\,mil) $<1$\,dB and $\Delta$IL(4$\to$12)/$\Delta$IL(4$\to$8) $\ge 2$ & 0.89\,dB; ratio 3.0 & pass & --\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Limitations}
+\begin{itemize}
+\item \emph{One host-via geometry with a modest return loss.} The conclusions hold for the via of Section~II. Its flush $|S_{dd11}|$ at the Nyquist frequency is $-7.3$\,dB on the production grid ($-6.4$\,dB on the fine grid), and the flush via is nearly opaque above 90\,GHz. Before the main runs, ten variants of antipad size and shape (375--500\,\si{\micro\metre}, round or oval), return-via layout (four vias, a six-via ring, ring radius 500--600\,\si{\micro\metre}, with or without stitching vias along the trace), smaller antipads on the planes next to the routing layer, and a stack with a plane on every layer all stayed between $-3.7$ and $-7.0$\,dB on the 20\,\si{\micro\metre} grid, and the time-domain response places the dominant discontinuity at the turn from the barrel into the stripline. An earlier pilot with four return vias at 0.7\,mm on a stack with a plane on every layer reached $-9.2$\,dB even with a 200\,\si{\micro\metre} stub, but was abandoned because of slow-decaying cavity resonances; no variant was optimised systematically. The measured coupon of~\cite{furniturewala2024} with a 4-mil stub shows $|S_{11}| = -22.9$\,dB at 53\,GHz. A better-matched via carries a smaller baseline reflection, so the COM \emph{differences} reported here are tied to this baseline and should be read as an example, not a universal limit; the stub loss on a matched line would be smaller (Section~\ref{sec:why}).
+\item \emph{Idealised conductors and materials.} Copper is perfectly conducting and zero-thickness in the 3-D model, the dielectric is isotropic and non-dispersive with a constant conductivity fitted at one frequency (this adds a small spurious loss at low frequency, $|S_{21}| = -0.06$\,dB at DC, and doubles the dielectric loss at 26.6\,GHz relative to a constant $\tan\delta$), and the drill tip, plating thickness, epoxy fill of the back-drill hole and non-functional pads are not modelled.
+\item \emph{Odd mode only.} The symmetry wall forces a perfectly symmetric pair; unequal stub lengths on the P and N legs (back-drill asymmetry), which convert differential to common mode, are outside this model and remain the open question posed in~\cite{gore2310}.
+\item \emph{The measurement benchmark is partial.} The measured anchor~\cite{ippich2013} is a single-ended launch in an 8-layer, lossier board with sparser planes and much longer stubs, measured only to 40\,GHz; drill, pads and return vias of the coupon are not published, and only the drill was bracketed. The unbackdrilled coupon is over-predicted by 17\,\% for reasons we could not find. The comparison with the 70\,GHz measurement of~\cite{furniturewala2024} is a trend check only, because that via geometry is not disclosed.
+\item \emph{COM set-up.} COM uses one configuration (CA/KR, package A, case~1), also as a proxy for the CR channel, host channels without crosstalk and an idealised trace model; the COM optimiser moves in equaliser steps of up to about 0.1\,dB~\cite{akbulut2026tol}, so differences of that size are not resolved, and the 3-in results are unreliable.
+\item \emph{Tolerance model.} Depth errors are modelled as independent uniform or normal variables per via; real back-drill processes have depth offsets that are correlated across a panel and depend on the measured board thickness.
+\end{itemize}
+
+\section{Conclusion}
+An open FDTD model of a back-drilled host via, benchmarked against measured stub resonances, was linked to the 802.3dj COM. For residual stubs left by back-drilling (a few mil) the stub does not resonate where COM is sensitive; it is a shunt capacitance of about 0.15\,fF per micrometre whose penalty grows roughly with the square of its length. For the via studied, the COM of an 8-in host channel drops by about 0.1\,dB at 4\,mil, 0.3--0.55\,dB at 6.6--7.9\,mil and 1.4\,dB at 12\,mil, ERL changes by several times as many decibels, and a Task Force channel with a short via--via segment loses up to 2.5 times more; the Task Force's 4\,$\pm$\,2\,mil costs 0.1--0.2\,dB in the 8-in channel relative to a flush via. Two practical points follow: back-drill limits should be set from the capacitance a stub adds in the actual via geometry, not from the quarter-wave frequency, and stubs at both ends of a channel must be judged together because their penalties do not add. The numbers belong to one via geometry with a high flush reflection and are not grid-converged (at least 20\,\% uncertainty, possibly overestimated as the 70\,GHz measurement comparison suggests); a better-matched via, sub-cell treatment of the circular conductors, the unexplained over-prediction of the unbackdrilled coupon, unequal stubs on the two legs of a pair, and measurements above 40\,GHz with disclosed geometry are the next steps. The model, the scripts and all S-parameters are released so that the result can be checked and extended.
+
+
+\section*{Conflicts of Interest}
+The author declares no conflicts of interest.
+
+\input{kaynakca}
+\end{document}

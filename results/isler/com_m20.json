@@ -1,0 +1,4 @@
+[{"key": "bare_L8_s0_m20", "ctx": "bare", "L_in": 8, "tx": "h_s0_m20f", "rx": "h_s0_m20f"},
+ {"key": "bare_L8_s200_m20", "ctx": "bare", "L_in": 8, "tx": "h_s200_m20f", "rx": "h_s200_m20f"},
+ {"key": "bare_L3_s0_m20", "ctx": "bare", "L_in": 3, "tx": "h_s0_m20f", "rx": "h_s0_m20f"},
+ {"key": "bare_L3_s200_m20", "ctx": "bare", "L_in": 3, "tx": "h_s200_m20f", "rx": "h_s200_m20f"}]

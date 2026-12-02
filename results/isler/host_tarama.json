@@ -1,0 +1,74 @@
+{
+ "h_s0": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 0.0,
+  "mesh": 30.0,
+  "nrts": 14000
+ },
+ "h_s50": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 50.0,
+  "mesh": 30.0,
+  "nrts": 14000
+ },
+ "h_s100": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 100.0,
+  "mesh": 30.0,
+  "nrts": 14000
+ },
+ "h_s150": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 150.0,
+  "mesh": 30.0,
+  "nrts": 14000
+ },
+ "h_s200": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 200.0,
+  "mesh": 30.0,
+  "nrts": 14000
+ },
+ "h_s300": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 300.0,
+  "mesh": 30.0,
+  "nrts": 14000
+ },
+ "h_s400": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 400.0,
+  "mesh": 30.0,
+  "nrts": 14000
+ },
+ "h_s600": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": 600.0,
+  "mesh": 30.0,
+  "nrts": 14000
+ },
+ "h_stam": {
+  "board": "host30",
+  "fence": 0,
+  "halka": "6",
+  "stub": "tam",
+  "mesh": 30.0,
+  "nrts": 14000
+ }
+}

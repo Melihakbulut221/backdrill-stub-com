@@ -1,0 +1,24 @@
+{
+ "h_s0_m13": {
+  "board": "host30",
+  "mesh": 13.333,
+  "fence": 0,
+  "halka": "6",
+  "nrts": 24000,
+  "stub": 0.0,
+  "exc_list": [
+   1
+  ]
+ },
+ "h_s200_m13": {
+  "board": "host30",
+  "mesh": 13.333,
+  "fence": 0,
+  "halka": "6",
+  "nrts": 24000,
+  "stub": 200.0,
+  "exc_list": [
+   1
+  ]
+ }
+}

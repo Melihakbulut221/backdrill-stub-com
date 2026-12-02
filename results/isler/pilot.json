@@ -1,0 +1,2 @@
+{"p_h200": {"board": "host30", "stub": 200.0, "mesh": 20.0},
+ "p_i07": {"board": "ippich", "stub": 966.0, "exc_list": [1]}}
